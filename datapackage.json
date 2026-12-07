@@ -1,9 +1,9 @@
 {
   "name": "software-usado-en-mexico",
-  "title": "Directorio de software usado en México (mexsaas)",
+  "title": "Directorio de software usado en México (MexSaas)",
   "description": "El software que usan los negocios en México: categoría, país de origen, precio de entrada en pesos, plan gratis, soporte y puntos del ranking orgánico de mexsaas. Solo datos públicos; si un dato no se conoce, la celda va vacía.",
   "homepage": "https://www.mexsaas.com/datos",
-  "version": "2026-11-01",
+  "version": "2026-12-01",
   "keywords": [
     "mexico",
     "software",
@@ -21,13 +21,13 @@
   ],
   "sources": [
     {
-      "title": "mexsaas",
+      "title": "MexSaas",
       "path": "https://www.mexsaas.com/datos"
     }
   ],
   "contributors": [
     {
-      "title": "mexsaas",
+      "title": "MexSaas",
       "path": "https://www.mexsaas.com",
       "role": "author"
     }
@@ -39,7 +39,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "rows": 411,
+      "rows": 496,
       "schema": {
         "fields": [
           {
@@ -174,7 +174,7 @@
           },
           {
             "name": "puntos_mes",
-            "description": "Puntos orgánicos del ranking de mexsaas este mes.",
+            "description": "Puntos orgánicos del ranking de MexSaas este mes.",
             "type": "number"
           },
           {

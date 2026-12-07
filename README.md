@@ -21,11 +21,11 @@ configs:
 
 # Software usado en México
 
-Directorio abierto del software que usan los negocios en México: **412 productos** con categoría, país de origen,
+Directorio abierto del software que usan los negocios en México: **497 productos** con categoría, país de origen,
 precio de entrada en pesos, plan gratis, soporte y puntos del ranking orgánico. Lo mantiene
 [mexsaas](https://www.mexsaas.com), el directorio y ranking del software que se usa en México.
 
-- **Datos al:** 2026-11-01. Este repositorio se actualiza solo cada semana desde
+- **Datos al:** 2026-12-01. Este repositorio se actualiza solo cada semana desde
   [mexsaas.com/datos](https://www.mexsaas.com/datos).
 - **Archivos:** `data/software.csv` (para Excel o Google Sheets), `data/software.json` (para programar) y
   `datapackage.json` (licencia y significado de cada columna, formato Frictionless Data Package).
@@ -76,7 +76,7 @@ sí/no se escriben `si` y `no`.
 | `funciones` | Funciones principales. En CSV, lista separada por /. |
 | `integraciones` | Integraciones publicadas. En CSV, lista separada por /. |
 | `soporte` | Canales de soporte. En CSV, lista separada por /. |
-| `puntos_mes` | Puntos orgánicos del ranking de mexsaas este mes. |
+| `puntos_mes` | Puntos orgánicos del ranking de MexSaas este mes. |
 | `sitio_web` | Sitio oficial del producto. |
 | `ficha_mexsaas` | Ficha del producto en mexsaas. |
 | `datos_revisados` | Fecha de la última revisión de los datos (AAAA-MM-DD). |
@@ -104,7 +104,7 @@ escribe a hola@mexsaas.com. Los cambios llegan a este repositorio en la siguient
 
 ## English
 
-Open dataset of the software used by businesses in Mexico (412 products): category, country of origin, entry
+Open dataset of the software used by businesses in Mexico (497 products): category, country of origin, entry
 price in Mexican pesos, free plan, support channels and organic ranking points, maintained by
 [mexsaas](https://www.mexsaas.com) and refreshed weekly. Column names and values are in Spanish; `datapackage.json`
 describes every column. License CC BY 4.0: attribute "mexsaas" with a link to https://www.mexsaas.com/datos.

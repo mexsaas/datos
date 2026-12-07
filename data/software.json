@@ -1,13 +1,13 @@
 {
- "nombre": "Directorio de software usado en México (mexsaas)",
+ "nombre": "Directorio de software usado en México (MexSaas)",
  "fuente": "https://www.mexsaas.com",
  "licencia": {
   "name": "CC BY 4.0",
   "url": "https://creativecommons.org/licenses/by/4.0/deed.es"
  },
- "atribucion": "Fuente: mexsaas (www.mexsaas.com)",
- "datos_al": "2026-11-01",
- "total": 412,
+ "atribucion": "Fuente: MexSaas (www.mexsaas.com)",
+ "datos_al": "2026-12-01",
+ "total": 497,
  "productos": [
   {
    "slug": "100-ladrillos",
@@ -87,6 +87,50 @@
    "datos_revisados": "2026-10-08"
   },
   {
+   "slug": "4you",
+   "nombre": "4you",
+   "que_hace": "Antivirus, escaneo de vulnerabilidades y simulador de phishing para pymes",
+   "categoria": "Ciberseguridad",
+   "otras_categorias": [],
+   "pais": "México",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": 88,
+   "precio_desde_usd": null,
+   "periodo_precio": "mes",
+   "plan_gratis": false,
+   "prueba_gratis": null,
+   "app_movil": null,
+   "para": [
+    "pymes",
+    "empresas-grandes"
+   ],
+   "tareas": [
+    "proteger-informacion"
+   ],
+   "funciones": [
+    "Antivirus profesional",
+    "Análisis de vulnerabilidades",
+    "Simulador de phishing",
+    "Capacitación en ciberseguridad",
+    "Respaldo diario en la nube",
+    "VPN para acceso remoto"
+   ],
+   "integraciones": [
+    "Google Workspace",
+    "Microsoft 365"
+   ],
+   "soporte": [
+    "telefono",
+    "correo"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://4yousecurity.com",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/4you",
+   "datos_revisados": "2026-12-04"
+  },
+  {
    "slug": "99minutos",
    "nombre": "99minutos",
    "que_hace": "Entregas de última milla",
@@ -130,10 +174,46 @@
     "whatsapp",
     "correo"
    ],
-   "puntos_mes": 65,
+   "puntos_mes": 64,
    "sitio_web": "https://99minutos.com",
    "ficha_mexsaas": "https://www.mexsaas.com/p/99minutos",
    "datos_revisados": "2026-10-01"
+  },
+  {
+   "slug": "adi-systems",
+   "nombre": "ADI SYSTEMS",
+   "que_hace": "Software para negocios reales",
+   "categoria": "Contabilidad",
+   "otras_categorias": [],
+   "pais": "México",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": null,
+   "precio_desde_usd": null,
+   "periodo_precio": null,
+   "plan_gratis": null,
+   "prueba_gratis": null,
+   "app_movil": null,
+   "para": [
+    "constructoras",
+    "restaurantes",
+    "tienditas"
+   ],
+   "tareas": [
+    "atencion-clientes"
+   ],
+   "funciones": [
+    "Control de inventario",
+    "Gestión de ventas",
+    "Interfaz interactiva"
+   ],
+   "integraciones": [],
+   "soporte": [],
+   "puntos_mes": 0,
+   "sitio_web": "https://adisystems.mx",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/adi-systems",
+   "datos_revisados": "2026-12-03"
   },
   {
    "slug": "adkondo",
@@ -276,6 +356,88 @@
    "datos_revisados": "2026-10-02"
   },
   {
+   "slug": "agora-meet",
+   "nombre": "Ágora Meet",
+   "que_hace": "Plataforma para asambleas digitales con validez legal",
+   "categoria": "Atención a clientes",
+   "otras_categorias": [],
+   "pais": "México",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": 3450,
+   "precio_desde_usd": null,
+   "periodo_precio": "pago único",
+   "plan_gratis": false,
+   "prueba_gratis": true,
+   "app_movil": null,
+   "para": [],
+   "tareas": [
+    "firmar-contratos",
+    "agendar-citas",
+    "atencion-clientes"
+   ],
+   "funciones": [
+    "Cumplimiento NOM-151",
+    "Grabación de sesiones",
+    "Votaciones en vivo",
+    "Firma electrónica avanzada",
+    "Control de quórum",
+    "Transcripción automática"
+   ],
+   "integraciones": [
+    "e.firma SAT"
+   ],
+   "soporte": [
+    "whatsapp",
+    "correo"
+   ],
+   "puntos_mes": 75,
+   "sitio_web": "https://agora-meet.com",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/agora-meet",
+   "datos_revisados": "2026-12-01"
+  },
+  {
+   "slug": "airbag",
+   "nombre": "Airbag",
+   "que_hace": "Mide la conducta de tus operadores de flota y premia el manejo seguro",
+   "categoria": "Movilidad",
+   "otras_categorias": [
+    "Logística y envíos"
+   ],
+   "pais": "México",
+   "ciudad": "CDMX",
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": null,
+   "precio_desde_usd": null,
+   "periodo_precio": null,
+   "plan_gratis": null,
+   "prueba_gratis": null,
+   "app_movil": true,
+   "para": [
+    "transportistas"
+   ],
+   "tareas": [
+    "reportes-y-datos",
+    "beneficios-empleados"
+   ],
+   "funciones": [
+    "Detalle de cada viaje",
+    "Detección de uso del celular",
+    "Ranking y retos para operadores",
+    "Puntos canjeables por premios",
+    "Tablero de conducta de operadores",
+    "Asistencias y seguro de vida"
+   ],
+   "integraciones": [],
+   "soporte": [],
+   "puntos_mes": 0,
+   "sitio_web": "https://airbagtech.io",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/airbag",
+   "datos_revisados": "2026-12-04"
+  },
+  {
    "slug": "airtable",
    "nombre": "Airtable",
    "que_hace": "Bases de datos y apps de trabajo sin programar",
@@ -320,6 +482,51 @@
    "sitio_web": "https://airtable.com",
    "ficha_mexsaas": "https://www.mexsaas.com/p/airtable",
    "datos_revisados": "2026-11-07"
+  },
+  {
+   "slug": "akiba",
+   "nombre": "Akiba",
+   "que_hace": "Cajas y fondos de ahorro, anticipos y créditos vía nómina para empresas",
+   "categoria": "RH y nómina",
+   "otras_categorias": [
+    "Finanzas"
+   ],
+   "pais": "México",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": null,
+   "precio_desde_usd": null,
+   "periodo_precio": null,
+   "plan_gratis": null,
+   "prueba_gratis": null,
+   "app_movil": true,
+   "para": [
+    "pymes",
+    "empresas-grandes"
+   ],
+   "tareas": [
+    "beneficios-empleados"
+   ],
+   "funciones": [
+    "Caja de ahorro",
+    "Fondo de ahorro",
+    "Anticipo de nómina",
+    "Crédito de nómina",
+    "App para colaboradores",
+    "Kioscos en planta"
+   ],
+   "integraciones": [],
+   "soporte": [
+    "whatsapp",
+    "telefono",
+    "correo",
+    "chat"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://akibaa.com",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/akiba",
+   "datos_revisados": "2026-12-04"
   },
   {
    "slug": "albo",
@@ -414,6 +621,54 @@
    "sitio_web": "https://alegra.com",
    "ficha_mexsaas": "https://www.mexsaas.com/p/alegra",
    "datos_revisados": "2026-10-01"
+  },
+  {
+   "slug": "alpha-erp",
+   "nombre": "ALPHA ERP®",
+   "que_hace": "Software administrativo, contable y de recursos humanos",
+   "categoria": "Contabilidad",
+   "otras_categorias": [],
+   "pais": "México",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": null,
+   "precio_desde_usd": null,
+   "periodo_precio": null,
+   "plan_gratis": null,
+   "prueba_gratis": true,
+   "app_movil": true,
+   "para": [
+    "pymes",
+    "constructoras",
+    "escuelas"
+   ],
+   "tareas": [
+    "contabilidad",
+    "atencion-clientes"
+   ],
+   "funciones": [
+    "Módulos integrados",
+    "Acceso online",
+    "Solución personalizada"
+   ],
+   "integraciones": [
+    "Shopify",
+    "WhatsApp",
+    "Mercado Libre",
+    "PayPal",
+    "Stripe",
+    "Netpay",
+    "Google Drive"
+   ],
+   "soporte": [
+    "telefono",
+    "correo"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://castelec.mx",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/alpha-erp",
+   "datos_revisados": "2026-12-02"
   },
   {
    "slug": "alus",
@@ -583,6 +838,156 @@
    "datos_revisados": "2026-10-08"
   },
   {
+   "slug": "apphive",
+   "nombre": "Apphive",
+   "que_hace": "Crea y publica apps nativas para iOS y Android sin programar",
+   "categoria": "Desarrollo y APIs",
+   "otras_categorias": [],
+   "pais": "México",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": null,
+   "precio_desde_usd": 70,
+   "periodo_precio": "mes",
+   "plan_gratis": true,
+   "prueba_gratis": false,
+   "app_movil": null,
+   "para": [
+    "startups",
+    "pymes"
+   ],
+   "tareas": [
+    "automatizar-con-ia"
+   ],
+   "funciones": [
+    "Generación de apps con IA",
+    "Editor visual de pantallas",
+    "Mapas y rutas GPS",
+    "Notificaciones push",
+    "Pagos dentro de la app",
+    "16 plantillas por giro"
+   ],
+   "integraciones": [
+    "Stripe",
+    "Google",
+    "Facebook",
+    "Google Play",
+    "App Store",
+    "Firebase"
+   ],
+   "soporte": [
+    "whatsapp",
+    "correo"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://apphive.io",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/apphive",
+   "datos_revisados": "2026-12-04"
+  },
+  {
+   "slug": "appio",
+   "nombre": "Appio",
+   "que_hace": "Cajero con IA en WhatsApp y repartidores para restaurantes, sin comisión",
+   "categoria": "Restaurantes",
+   "otras_categorias": [
+    "WhatsApp y chat",
+    "Logística y envíos"
+   ],
+   "pais": "México",
+   "ciudad": "CDMX",
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": 5000,
+   "precio_desde_usd": null,
+   "periodo_precio": "mes",
+   "plan_gratis": false,
+   "prueba_gratis": null,
+   "app_movil": null,
+   "para": [
+    "restaurantes"
+   ],
+   "tareas": [
+    "atender-whatsapp",
+    "automatizar-con-ia",
+    "enviar-paquetes",
+    "cobrar"
+   ],
+   "funciones": [
+    "Cajero IA en WhatsApp",
+    "Repartidores ilimitados 24/7",
+    "Seguimiento por WhatsApp",
+    "Pedidos asegurados",
+    "Cobertura de 15 km",
+    "Sin comisión por pedido"
+   ],
+   "integraciones": [
+    "WhatsApp"
+   ],
+   "soporte": [
+    "whatsapp"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://appio.ai",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/appio",
+   "datos_revisados": "2026-12-04"
+  },
+  {
+   "slug": "apunto",
+   "nombre": "Apunto",
+   "que_hace": "Sistema para freight forwarders: cotiza, rastrea, factura y mide el margen",
+   "categoria": "Logística y envíos",
+   "otras_categorias": [
+    "Ventas y CRM"
+   ],
+   "pais": "México",
+   "ciudad": "Monterrey",
+   "fundada": 2024,
+   "verificado": false,
+   "precio_desde_mxn": null,
+   "precio_desde_usd": null,
+   "periodo_precio": null,
+   "plan_gratis": null,
+   "prueba_gratis": null,
+   "app_movil": null,
+   "para": [
+    "transportistas"
+   ],
+   "tareas": [
+    "crm-ventas",
+    "facturar",
+    "reportes-y-datos",
+    "automatizar-con-ia"
+   ],
+   "funciones": [
+    "Rastreo de B/L, contenedor y guía",
+    "Profit Tracker por operación",
+    "CRM y cotizador",
+    "Facturación CFDI 4.0 y Carta Porte",
+    "Workflows automatizados",
+    "Agente IA y servidor MCP"
+   ],
+   "integraciones": [
+    "Facturama",
+    "Alegra",
+    "CONTPAQi",
+    "HubSpot",
+    "Pipedrive",
+    "ShipsGo",
+    "SeaRates",
+    "EFEX"
+   ],
+   "soporte": [
+    "telefono",
+    "correo",
+    "whatsapp"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://apunto.io",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/apunto",
+   "datos_revisados": "2026-12-04"
+  },
+  {
    "slug": "arq",
    "nombre": "ARQ",
    "que_hace": "Dólares y euros digitales, tarjeta y pagos internacionales",
@@ -669,7 +1074,7 @@
     "chat",
     "correo"
    ],
-   "puntos_mes": 2,
+   "puntos_mes": 0,
    "sitio_web": "https://nomina.artostudio.ai",
    "ficha_mexsaas": "https://www.mexsaas.com/p/arto-nomina",
    "datos_revisados": "2026-10-26"
@@ -857,6 +1262,50 @@
    "datos_revisados": "2026-10-01"
   },
   {
+   "slug": "autodesk-construction-cloud",
+   "nombre": "Autodesk Construction Cloud",
+   "que_hace": "Documentos, modelos BIM y gestión de obra de Autodesk en la nube",
+   "categoria": "Construcción",
+   "otras_categorias": [
+    "Productividad"
+   ],
+   "pais": "EE.UU.",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": null,
+   "precio_desde_usd": null,
+   "periodo_precio": null,
+   "plan_gratis": false,
+   "prueba_gratis": true,
+   "app_movil": true,
+   "para": [
+    "constructoras",
+    "arquitectos",
+    "empresas-grandes"
+   ],
+   "tareas": [
+    "gestionar-proyectos",
+    "comunicacion-equipo",
+    "reportes-y-datos",
+    "automatizar-con-ia"
+   ],
+   "funciones": [
+    "Entorno común de datos (CDE)",
+    "Coordinación de modelos BIM",
+    "RFIs y reportes diarios",
+    "Cuantificación y estimación",
+    "Gestión de licitaciones",
+    "App móvil para obra"
+   ],
+   "integraciones": [],
+   "soporte": [],
+   "puntos_mes": 0,
+   "sitio_web": "https://construction.autodesk.com",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/autodesk-construction-cloud",
+   "datos_revisados": "2026-12-04"
+  },
+  {
    "slug": "autopaquete",
    "nombre": "Autopaquete",
    "que_hace": "Compara paqueterías y genera guías en segundos",
@@ -900,6 +1349,58 @@
    "sitio_web": "https://autopaquete.com.mx",
    "ficha_mexsaas": "https://www.mexsaas.com/p/autopaquete",
    "datos_revisados": "2026-11-18"
+  },
+  {
+   "slug": "avena",
+   "nombre": "Avena",
+   "que_hace": "Planes de alimentación, expediente clínico y agenda para nutriólogos",
+   "categoria": "Salud",
+   "otras_categorias": [
+    "Agenda y reservas"
+   ],
+   "pais": "EE.UU.",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": 299,
+   "precio_desde_usd": null,
+   "periodo_precio": "mes",
+   "plan_gratis": false,
+   "prueba_gratis": true,
+   "app_movil": true,
+   "para": [
+    "consultorios-medicos",
+    "gimnasios"
+   ],
+   "tareas": [
+    "expediente-clinico",
+    "agendar-citas",
+    "cobrar",
+    "automatizar-con-ia"
+   ],
+   "funciones": [
+    "Planes de alimentación con SMAE",
+    "Más de 30,000 recetas",
+    "Expediente clínico personalizable",
+    "Agenda con confirmación por WhatsApp",
+    "App para pacientes",
+    "Importación de reportes InBody"
+   ],
+   "integraciones": [
+    "Stripe",
+    "Google Drive",
+    "WhatsApp",
+    "InBody"
+   ],
+   "soporte": [
+    "correo",
+    "telefono",
+    "chat"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://avena.io",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/avena",
+   "datos_revisados": "2026-12-04"
   },
   {
    "slug": "b2chat",
@@ -950,6 +1451,51 @@
    "sitio_web": "https://b2chat.io",
    "ficha_mexsaas": "https://www.mexsaas.com/p/b2chat",
    "datos_revisados": "2026-10-08"
+  },
+  {
+   "slug": "baja-apps-tech",
+   "nombre": "Baja Apps Tech",
+   "que_hace": "Desarrollamos software empresarial y soluciones",
+   "categoria": "Desarrollo y APIs",
+   "otras_categorias": [],
+   "pais": "México",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": null,
+   "precio_desde_usd": null,
+   "periodo_precio": null,
+   "plan_gratis": null,
+   "prueba_gratis": null,
+   "app_movil": null,
+   "para": [
+    "pymes",
+    "constructoras",
+    "escuelas"
+   ],
+   "tareas": [
+    "facturar",
+    "cobrar",
+    "punto-de-venta"
+   ],
+   "funciones": [
+    "Información en tiempo real",
+    "Automatización de procesos",
+    "Integración de aplicaciones"
+   ],
+   "integraciones": [
+    "SAT",
+    "WhatsApp",
+    "CONTPAQi"
+   ],
+   "soporte": [
+    "whatsapp",
+    "correo"
+   ],
+   "puntos_mes": 50,
+   "sitio_web": "https://bajaapps.com",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/baja-apps-tech",
+   "datos_revisados": "2026-12-06"
   },
   {
    "slug": "base",
@@ -1044,6 +1590,54 @@
    "datos_revisados": "2026-11-07"
   },
   {
+   "slug": "bdc-ai",
+   "nombre": "BDC AI",
+   "que_hace": "CRM de WhatsApp con agentes IA",
+   "categoria": "Ventas y CRM",
+   "otras_categorias": [],
+   "pais": "México",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": 5000,
+   "precio_desde_usd": null,
+   "periodo_precio": "mes",
+   "plan_gratis": null,
+   "prueba_gratis": true,
+   "app_movil": true,
+   "para": [
+    "agencias",
+    "pymes",
+    "constructoras"
+   ],
+   "tareas": [
+    "atencion-clientes",
+    "agendar-citas",
+    "cobrar"
+   ],
+   "funciones": [
+    "Agente IA 24/7",
+    "Automatización de leads",
+    "Interacción vía WhatsApp",
+    "Pagas por conversación",
+    "CRM incluido",
+    "Agente IA entrenado"
+   ],
+   "integraciones": [
+    "WhatsApp",
+    "Instagram",
+    "Meta Ads"
+   ],
+   "soporte": [
+    "whatsapp",
+    "correo"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://bdcai.com",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/bdc-ai",
+   "datos_revisados": "2026-11-24"
+  },
+  {
    "slug": "belvo",
    "nombre": "Belvo",
    "que_hace": "API de open finance para LatAm",
@@ -1078,10 +1672,64 @@
    "soporte": [
     "correo"
    ],
-   "puntos_mes": 70,
+   "puntos_mes": 69,
    "sitio_web": "https://belvo.com",
    "ficha_mexsaas": "https://www.mexsaas.com/p/belvo",
    "datos_revisados": "2026-10-01"
+  },
+  {
+   "slug": "beserva",
+   "nombre": "Beserva",
+   "que_hace": "Agente de IA, agenda y CRM por WhatsApp para negocios de belleza",
+   "categoria": "WhatsApp y chat",
+   "otras_categorias": [
+    "Agenda y reservas",
+    "Ventas y CRM"
+   ],
+   "pais": "México",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": 1799,
+   "precio_desde_usd": null,
+   "periodo_precio": "mes",
+   "plan_gratis": false,
+   "prueba_gratis": null,
+   "app_movil": null,
+   "para": [
+    "salones-de-belleza"
+   ],
+   "tareas": [
+    "atender-whatsapp",
+    "agendar-citas",
+    "crm-ventas",
+    "automatizar-con-ia",
+    "cobrar"
+   ],
+   "funciones": [
+    "Agente de IA en WhatsApp",
+    "Bandeja con Instagram y Messenger",
+    "Citas, recordatorios y confirmaciones",
+    "Ligas de pago",
+    "CRM con historial y etiquetas",
+    "Configuración hecha por su equipo"
+   ],
+   "integraciones": [
+    "WhatsApp",
+    "Instagram",
+    "Messenger",
+    "Google Maps",
+    "Stripe"
+   ],
+   "soporte": [
+    "whatsapp",
+    "correo",
+    "telefono"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://beserva.com",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/beserva",
+   "datos_revisados": "2026-12-04"
   },
   {
    "slug": "bigquery",
@@ -1178,6 +1826,52 @@
    "sitio_web": "https://billpocket.com",
    "ficha_mexsaas": "https://www.mexsaas.com/p/billpocket",
    "datos_revisados": "2026-10-08"
+  },
+  {
+   "slug": "bimsa-reports",
+   "nombre": "BIMSA Reports",
+   "que_hace": "Precios unitarios, costos de obra y prospectos de proyectos en México",
+   "categoria": "Construcción",
+   "otras_categorias": [
+    "Analítica y datos"
+   ],
+   "pais": "México",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": null,
+   "precio_desde_usd": null,
+   "periodo_precio": null,
+   "plan_gratis": false,
+   "prueba_gratis": null,
+   "app_movil": true,
+   "para": [
+    "constructoras",
+    "arquitectos",
+    "fabricas"
+   ],
+   "tareas": [
+    "reportes-y-datos",
+    "crm-ventas"
+   ],
+   "funciones": [
+    "30,000 análisis de precios unitarios",
+    "27,000 precios de materiales",
+    "Modelos paramétricos de costo",
+    "Prospectos de obras en México",
+    "Libro impreso y versión en línea",
+    "Estudios para fabricantes"
+   ],
+   "integraciones": [],
+   "soporte": [
+    "correo",
+    "whatsapp",
+    "chat"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://bimsareports.com",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/bimsa-reports",
+   "datos_revisados": "2026-12-04"
   },
   {
    "slug": "bind-erp",
@@ -1544,6 +2238,44 @@
    "datos_revisados": "2026-10-11"
   },
   {
+   "slug": "bono",
+   "nombre": "Bono",
+   "que_hace": "Medición de huella de carbono y plan de descarbonización para industrias",
+   "categoria": "Analítica y datos",
+   "otras_categorias": [],
+   "pais": "México",
+   "ciudad": "CDMX",
+   "fundada": 2021,
+   "verificado": false,
+   "precio_desde_mxn": null,
+   "precio_desde_usd": null,
+   "periodo_precio": null,
+   "plan_gratis": null,
+   "prueba_gratis": null,
+   "app_movil": null,
+   "para": [
+    "fabricas",
+    "empresas-grandes"
+   ],
+   "tareas": [
+    "reportes-y-datos"
+   ],
+   "funciones": [
+    "Medición de huella de carbono",
+    "Metas alineadas a SBTi",
+    "Ruta de descarbonización",
+    "Evaluación de proveedores",
+    "Usuarios e instalaciones ilimitados",
+    "Financiamiento con tasa preferente"
+   ],
+   "integraciones": [],
+   "soporte": [],
+   "puntos_mes": 0,
+   "sitio_web": "https://bono.eco",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/bono",
+   "datos_revisados": "2026-12-04"
+  },
+  {
    "slug": "booksy",
    "nombre": "Booksy",
    "que_hace": "Reservas, calendario y pagos para salones y barberías",
@@ -1580,6 +2312,57 @@
    "sitio_web": "https://booksy.com",
    "ficha_mexsaas": "https://www.mexsaas.com/p/booksy",
    "datos_revisados": "2026-10-08"
+  },
+  {
+   "slug": "brandme",
+   "nombre": "BrandMe",
+   "que_hace": "Búsqueda de influencers, análisis de audiencias y gestión de campañas",
+   "categoria": "Marketing",
+   "otras_categorias": [
+    "Analítica y datos"
+   ],
+   "pais": "México",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": null,
+   "precio_desde_usd": 150,
+   "periodo_precio": "mes",
+   "plan_gratis": true,
+   "prueba_gratis": null,
+   "app_movil": null,
+   "para": [
+    "agencias",
+    "empresas-grandes"
+   ],
+   "tareas": [
+    "marketing-influencers",
+    "redes-sociales",
+    "reportes-y-datos"
+   ],
+   "funciones": [
+    "Buscador global de influencers",
+    "Análisis de audiencia y autenticidad",
+    "Estimación de seguidores falsos",
+    "CRM de campañas e influencers",
+    "Enlaces de rastreo",
+    "Reportes exportables a PDF y Excel"
+   ],
+   "integraciones": [
+    "Instagram",
+    "YouTube",
+    "TikTok",
+    "Twitch",
+    "Facebook",
+    "Bit.ly"
+   ],
+   "soporte": [
+    "whatsapp"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://brandme.la",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/brandme",
+   "datos_revisados": "2026-12-04"
   },
   {
    "slug": "bsale",
@@ -1626,6 +2409,53 @@
    "datos_revisados": "2026-10-08"
   },
   {
+   "slug": "buildpeer",
+   "nombre": "Buildpeer",
+   "que_hace": "Control de obra con evidencia en campo, avance y estimaciones",
+   "categoria": "Construcción",
+   "otras_categorias": [
+    "Productividad"
+   ],
+   "pais": "México",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": null,
+   "precio_desde_usd": null,
+   "periodo_precio": null,
+   "plan_gratis": false,
+   "prueba_gratis": null,
+   "app_movil": null,
+   "para": [
+    "constructoras",
+    "inmobiliarias"
+   ],
+   "tareas": [
+    "gestionar-proyectos",
+    "comunicacion-equipo",
+    "reportes-y-datos"
+   ],
+   "funciones": [
+    "Avance con evidencia fotográfica",
+    "Curva S en pesos",
+    "Estimaciones contra contrato",
+    "Órdenes de cambio aprobadas",
+    "Control de versiones de planos",
+    "Hilos ligados a planos"
+   ],
+   "integraciones": [
+    "MS Project",
+    "Excel"
+   ],
+   "soporte": [
+    "telefono"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://buildpeer.com",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/buildpeer",
+   "datos_revisados": "2026-12-04"
+  },
+  {
    "slug": "buk",
    "nombre": "Buk",
    "que_hace": "RH y nómina para empresas",
@@ -1664,7 +2494,7 @@
     "telefono",
     "whatsapp"
    ],
-   "puntos_mes": 67,
+   "puntos_mes": 66,
    "sitio_web": "https://buk.mx",
    "ficha_mexsaas": "https://www.mexsaas.com/p/buk",
    "datos_revisados": "2026-10-01"
@@ -1759,6 +2589,51 @@
    "sitio_web": "https://calisto.ai",
    "ficha_mexsaas": "https://www.mexsaas.com/p/calisto",
    "datos_revisados": "2026-10-01"
+  },
+  {
+   "slug": "camillion",
+   "nombre": "Camillion",
+   "que_hace": "Tareas de sucursal verificadas con fotos e IA para cadenas multi-sucursal",
+   "categoria": "Productividad",
+   "otras_categorias": [
+    "Restaurantes",
+    "Inteligencia artificial"
+   ],
+   "pais": "México",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": null,
+   "precio_desde_usd": null,
+   "periodo_precio": null,
+   "plan_gratis": null,
+   "prueba_gratis": null,
+   "app_movil": null,
+   "para": [
+    "restaurantes",
+    "empresas-grandes"
+   ],
+   "tareas": [
+    "comunicacion-equipo",
+    "reportes-y-datos",
+    "automatizar-con-ia"
+   ],
+   "funciones": [
+    "Verificación de tareas por foto",
+    "Fotos con hora y GPS",
+    "Puntaje por sucursal",
+    "Asignación de tareas",
+    "Chat y anuncios de equipo",
+    "Agente de IA para operaciones"
+   ],
+   "integraciones": [],
+   "soporte": [
+    "correo"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://camillion.ai",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/camillion",
+   "datos_revisados": "2026-12-04"
   },
   {
    "slug": "campus-movil",
@@ -2029,6 +2904,54 @@
    "datos_revisados": "2026-10-01"
   },
   {
+   "slug": "cargamos",
+   "nombre": "Cargamos",
+   "que_hace": "Agentes de IA que despachan y siguen rutas de reparto por WhatsApp",
+   "categoria": "Logística y envíos",
+   "otras_categorias": [
+    "Inteligencia artificial"
+   ],
+   "pais": "México",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": null,
+   "precio_desde_usd": null,
+   "periodo_precio": null,
+   "plan_gratis": null,
+   "prueba_gratis": null,
+   "app_movil": false,
+   "para": [
+    "transportistas"
+   ],
+   "tareas": [
+    "enviar-paquetes",
+    "automatizar-con-ia",
+    "reportes-y-datos"
+   ],
+   "funciones": [
+    "Check-in diario de choferes",
+    "Seguimiento por llamada y WhatsApp",
+    "Reasignación de rutas",
+    "Alertas de rutas atrasadas",
+    "Pruebas de entrega y firmas",
+    "Reportes de SLA al cierre"
+   ],
+   "integraciones": [
+    "WhatsApp",
+    "Excel",
+    "ChatGPT",
+    "Claude"
+   ],
+   "soporte": [
+    "correo"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://cargamos.com",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/cargamos",
+   "datos_revisados": "2026-12-04"
+  },
+  {
    "slug": "cegid",
    "nombre": "Cegid",
    "que_hace": "Nómina y gestión laboral en la nube",
@@ -2120,6 +3043,54 @@
    "sitio_web": "https://ceropapel.mx",
    "ficha_mexsaas": "https://www.mexsaas.com/p/cero-papel",
    "datos_revisados": "2026-10-08"
+  },
+  {
+   "slug": "chambasai",
+   "nombre": "ChambasAI",
+   "que_hace": "Reclutamiento de personal operativo por WhatsApp",
+   "categoria": "Ventas y CRM",
+   "otras_categorias": [],
+   "pais": "México",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": 1000,
+   "precio_desde_usd": null,
+   "periodo_precio": "mes",
+   "plan_gratis": false,
+   "prueba_gratis": false,
+   "app_movil": null,
+   "para": [
+    "restaurantes",
+    "consultorios-medicos",
+    "pymes"
+   ],
+   "tareas": [
+    "reclutar",
+    "agendar-citas",
+    "atencion-clientes"
+   ],
+   "funciones": [
+    "Asistente personal",
+    "Respuestas inmediatas",
+    "Publicación rápida de vacantes"
+   ],
+   "integraciones": [
+    "WhatsApp",
+    "Facebook",
+    "Instagram",
+    "LinkedIn",
+    "Twitter",
+    "TikTok"
+   ],
+   "soporte": [
+    "whatsapp",
+    "correo"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://chambas.ai",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/chambasai",
+   "datos_revisados": "2026-12-04"
   },
   {
    "slug": "chatflow",
@@ -2240,10 +3211,61 @@
     "whatsapp",
     "correo"
    ],
-   "puntos_mes": 0,
+   "puntos_mes": 1,
    "sitio_web": "https://checadia.com",
    "ficha_mexsaas": "https://www.mexsaas.com/p/checadia",
    "datos_revisados": "2026-11-10"
+  },
+  {
+   "slug": "checometro",
+   "nombre": "Checómetro",
+   "que_hace": "Registro de jornada laboral desde el celular",
+   "categoria": "RH y nómina",
+   "otras_categorias": [],
+   "pais": "México",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": 149,
+   "precio_desde_usd": null,
+   "periodo_precio": "mes",
+   "plan_gratis": true,
+   "prueba_gratis": true,
+   "app_movil": null,
+   "para": [
+    "pymes",
+    "constructoras",
+    "restaurantes"
+   ],
+   "tareas": [
+    "atencion-clientes",
+    "agendar-citas",
+    "cobrar"
+   ],
+   "funciones": [
+    "Sin instalar apps",
+    "Liga por WhatsApp",
+    "Hora del servidor",
+    "Guardar en celular sin señal",
+    "Correcciones registradas",
+    "Conformidad semanal"
+   ],
+   "integraciones": [
+    "Stripe",
+    "WhatsApp",
+    "Google Drive",
+    "Dropbox",
+    "Zapier",
+    "Slack"
+   ],
+   "soporte": [
+    "correo",
+    "telefono"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://checometro.com",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/checometro",
+   "datos_revisados": "2026-11-26"
   },
   {
    "slug": "cincel",
@@ -2577,7 +3599,7 @@
     "telefono",
     "correo"
    ],
-   "puntos_mes": 77,
+   "puntos_mes": 78,
    "sitio_web": "https://clip.mx",
    "ficha_mexsaas": "https://www.mexsaas.com/p/clip",
    "datos_revisados": "2026-10-01"
@@ -2704,6 +3726,60 @@
    "sitio_web": "https://clupp.com.mx",
    "ficha_mexsaas": "https://www.mexsaas.com/p/clupp",
    "datos_revisados": "2026-10-08"
+  },
+  {
+   "slug": "cofers",
+   "nombre": "Cofers",
+   "que_hace": "Tesorería que conecta bancos, ERP y SAT para conciliar y dispersar pagos",
+   "categoria": "Finanzas",
+   "otras_categorias": [
+    "Contabilidad",
+    "Inteligencia artificial"
+   ],
+   "pais": "México",
+   "ciudad": "CDMX",
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": null,
+   "precio_desde_usd": null,
+   "periodo_precio": null,
+   "plan_gratis": null,
+   "prueba_gratis": null,
+   "app_movil": null,
+   "para": [
+    "empresas-grandes",
+    "pymes",
+    "contadores"
+   ],
+   "tareas": [
+    "reportes-y-datos",
+    "contabilidad",
+    "automatizar-con-ia",
+    "automatizar-con-api"
+   ],
+   "funciones": [
+    "Conexión con más de 50 bancos",
+    "Conciliación con CFDI usando IA",
+    "Dispersión masiva por SPEI",
+    "Flujo de efectivo proyectado",
+    "Consolidación multiempresa",
+    "Agentes de IA de tesorería"
+   ],
+   "integraciones": [
+    "BBVA",
+    "Santander",
+    "Banorte",
+    "Banamex",
+    "HSBC",
+    "SAP",
+    "Oracle NetSuite",
+    "Odoo"
+   ],
+   "soporte": [],
+   "puntos_mes": 0,
+   "sitio_web": "https://cofers.mx",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/cofers",
+   "datos_revisados": "2026-12-04"
   },
   {
    "slug": "colektia",
@@ -2928,6 +4004,52 @@
    "datos_revisados": "2026-10-18"
   },
   {
+   "slug": "cometa",
+   "nombre": "Cometa",
+   "que_hace": "Cobranza, admisiones, calificaciones y comunicación para colegios privados",
+   "categoria": "Educación",
+   "otras_categorias": [
+    "Pagos"
+   ],
+   "pais": "México",
+   "ciudad": "CDMX",
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": null,
+   "precio_desde_usd": null,
+   "periodo_precio": null,
+   "plan_gratis": null,
+   "prueba_gratis": null,
+   "app_movil": true,
+   "para": [
+    "escuelas"
+   ],
+   "tareas": [
+    "cobranza-escolar",
+    "cobrar",
+    "tienda-en-linea",
+    "reportes-y-datos"
+   ],
+   "funciones": [
+    "Recordatorios de pago",
+    "Tienda de uniformes",
+    "Admisiones y reinscripciones",
+    "Boletas SEP automáticas",
+    "Comunicados por WhatsApp",
+    "App para familias"
+   ],
+   "integraciones": [
+    "WhatsApp"
+   ],
+   "soporte": [
+    "whatsapp"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://cometaedu.com",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/cometa",
+   "datos_revisados": "2026-12-04"
+  },
+  {
    "slug": "comunidadfeliz",
    "nombre": "ComunidadFeliz",
    "que_hace": "Cobranza y administración de condominios y edificios",
@@ -2970,6 +4092,43 @@
    "sitio_web": "https://comunidadfeliz.mx",
    "ficha_mexsaas": "https://www.mexsaas.com/p/comunidadfeliz",
    "datos_revisados": "2026-10-08"
+  },
+  {
+   "slug": "conciliamx",
+   "nombre": "ConciliaMx",
+   "que_hace": "Conciliación bancaria con ventas en minutos",
+   "categoria": "Finanzas",
+   "otras_categorias": [],
+   "pais": "México",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": 149,
+   "precio_desde_usd": null,
+   "periodo_precio": null,
+   "plan_gratis": null,
+   "prueba_gratis": true,
+   "app_movil": null,
+   "para": [
+    "freelancers",
+    "pymes",
+    "consultorios-medicos"
+   ],
+   "tareas": [],
+   "funciones": [
+    "Conciliación rápida",
+    "Sin registros complicados",
+    "Soporte por Telegram"
+   ],
+   "integraciones": [
+    "Telegram",
+    "BBVA"
+   ],
+   "soporte": [],
+   "puntos_mes": 0,
+   "sitio_web": "https://conciliamx.netlify.app",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/conciliamx",
+   "datos_revisados": "2026-11-25"
   },
   {
    "slug": "condia",
@@ -3244,6 +4403,48 @@
    "sitio_web": "https://contalink.com",
    "ficha_mexsaas": "https://www.mexsaas.com/p/contalink",
    "datos_revisados": "2026-10-01"
+  },
+  {
+   "slug": "contalisto",
+   "nombre": "Contalisto",
+   "que_hace": "Declaraciones ante el SAT y trámites de RFC para personas físicas y negocios",
+   "categoria": "Contabilidad",
+   "otras_categorias": [],
+   "pais": "México",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": 299,
+   "precio_desde_usd": null,
+   "periodo_precio": "mes",
+   "plan_gratis": null,
+   "prueba_gratis": null,
+   "app_movil": null,
+   "para": [
+    "freelancers",
+    "pymes"
+   ],
+   "tareas": [
+    "contabilidad"
+   ],
+   "funciones": [
+    "Calculadora de ISR estimado",
+    "Declaraciones de IVA e ISR",
+    "Declaraciones atrasadas",
+    "Trámite de RFC y contraseña SAT",
+    "Conciliación de estados de cuenta",
+    "Recordatorios de fechas fiscales"
+   ],
+   "integraciones": [],
+   "soporte": [
+    "whatsapp",
+    "telefono",
+    "correo"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://contalisto.com",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/contalisto",
+   "datos_revisados": "2026-12-04"
   },
   {
    "slug": "contarte",
@@ -3642,6 +4843,91 @@
    "datos_revisados": "2026-10-08"
   },
   {
+   "slug": "cri",
+   "nombre": "CRI",
+   "que_hace": "Gestión escolar para instituciones educativas",
+   "categoria": "Educación",
+   "otras_categorias": [],
+   "pais": "México",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": null,
+   "precio_desde_usd": null,
+   "periodo_precio": null,
+   "plan_gratis": null,
+   "prueba_gratis": true,
+   "app_movil": true,
+   "para": [
+    "escuelas"
+   ],
+   "tareas": [
+    "facturar",
+    "atencion-clientes",
+    "cobrar"
+   ],
+   "funciones": [
+    "Gestión de calificaciones",
+    "App móvil para padres",
+    "Comunicación institucional"
+   ],
+   "integraciones": [
+    "SAT",
+    "WhatsApp",
+    "Stripe"
+   ],
+   "soporte": [
+    "whatsapp",
+    "telefono",
+    "correo"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://whatsnewcri.mx",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/cri",
+   "datos_revisados": "2026-11-26"
+  },
+  {
+   "slug": "cuantik",
+   "nombre": "CUANTIK",
+   "que_hace": "Software de precios unitarios y presupuestos de obra",
+   "categoria": "Construcción",
+   "otras_categorias": [
+    "Inmobiliario"
+   ],
+   "pais": "México",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": 360,
+   "precio_desde_usd": null,
+   "periodo_precio": "mes",
+   "plan_gratis": null,
+   "prueba_gratis": null,
+   "app_movil": null,
+   "para": [
+    "constructoras",
+    "arquitectos",
+    "pymes"
+   ],
+   "tareas": [],
+   "funciones": [
+    "Análisis de precios unitarios",
+    "Generación de presupuestos en PDF y Excel",
+    "Catálogo de insumos reutilizable",
+    "Cálculo de FSR",
+    "Explosión de insumos",
+    "Control de obra"
+   ],
+   "integraciones": [],
+   "soporte": [
+    "correo"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://cuantik.com.mx",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/cuantik",
+   "datos_revisados": "2026-12-04"
+  },
+  {
    "slug": "cubbo",
    "nombre": "Cubbo",
    "que_hace": "Fulfillment para marcas en línea",
@@ -3803,6 +5089,55 @@
    "datos_revisados": "2026-10-08"
   },
   {
+   "slug": "cursalab",
+   "nombre": "Cursalab",
+   "que_hace": "Capacitación, onboarding y auditorías de procesos para personal operativo",
+   "categoria": "Educación",
+   "otras_categorias": [
+    "RH y nómina"
+   ],
+   "pais": "Perú",
+   "ciudad": "CDMX",
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": null,
+   "precio_desde_usd": null,
+   "periodo_precio": null,
+   "plan_gratis": null,
+   "prueba_gratis": true,
+   "app_movil": true,
+   "para": [
+    "empresas-grandes"
+   ],
+   "tareas": [
+    "beneficios-empleados",
+    "reportes-y-datos",
+    "automatizar-con-ia"
+   ],
+   "funciones": [
+    "Rutas de aprendizaje",
+    "Inducciones con gamificación",
+    "Auditorías con checklists",
+    "Constancias DC-3 y DC-4",
+    "Encuestas NPS por QR",
+    "App móvil nativa"
+   ],
+   "integraciones": [
+    "Gmail",
+    "Outlook",
+    "Zoom",
+    "Teams"
+   ],
+   "soporte": [
+    "whatsapp",
+    "telefono"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://cursalab.io",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/cursalab",
+   "datos_revisados": "2026-12-04"
+  },
+  {
    "slug": "cyberlab",
    "nombre": "CyberLab",
    "que_hace": "Sistema en la nube para laboratorios clínicos",
@@ -3845,6 +5180,47 @@
    "sitio_web": "https://cyber-lab.com.mx",
    "ficha_mexsaas": "https://www.mexsaas.com/p/cyberlab",
    "datos_revisados": "2026-11-19"
+  },
+  {
+   "slug": "cype",
+   "nombre": "CYPE",
+   "que_hace": "Software de cálculo estructural, instalaciones y BIM para obra",
+   "categoria": "Construcción",
+   "otras_categorias": [],
+   "pais": "España",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": null,
+   "precio_desde_usd": null,
+   "periodo_precio": null,
+   "plan_gratis": false,
+   "prueba_gratis": true,
+   "app_movil": null,
+   "para": [
+    "arquitectos",
+    "constructoras"
+   ],
+   "tareas": [
+    "gestionar-proyectos"
+   ],
+   "funciones": [
+    "Cálculo de estructuras",
+    "Diseño de instalaciones",
+    "Simulación energética y acústica",
+    "Flujo de trabajo Open BIM",
+    "Licencia de evaluación 30 días",
+    "Licencia campus para estudiantes"
+   ],
+   "integraciones": [],
+   "soporte": [
+    "telefono",
+    "correo"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://cype.com",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/cype",
+   "datos_revisados": "2026-12-04"
   },
   {
    "slug": "darwin-ai",
@@ -4042,6 +5418,54 @@
    "sitio_web": "https://deliverect.com",
    "ficha_mexsaas": "https://www.mexsaas.com/p/deliverect",
    "datos_revisados": "2026-11-19"
+  },
+  {
+   "slug": "delta-protect",
+   "nombre": "Delta Protect",
+   "que_hace": "Plataforma Apolo y servicios de ciberseguridad e ISO 27001 para empresas",
+   "categoria": "Ciberseguridad",
+   "otras_categorias": [],
+   "pais": "México",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": null,
+   "precio_desde_usd": null,
+   "periodo_precio": null,
+   "plan_gratis": null,
+   "prueba_gratis": null,
+   "app_movil": null,
+   "para": [
+    "startups",
+    "pymes",
+    "empresas-grandes"
+   ],
+   "tareas": [
+    "proteger-informacion"
+   ],
+   "funciones": [
+    "Plataforma Apolo 3 en 1",
+    "Gestión de ISO 27001",
+    "Simulaciones de phishing",
+    "Monitoreo de dark web",
+    "Pentesting y SOC 24/7",
+    "CISO como servicio"
+   ],
+   "integraciones": [
+    "AWS",
+    "Microsoft Azure",
+    "Google Cloud Platform",
+    "Google Workspace",
+    "Microsoft 365",
+    "SentinelOne"
+   ],
+   "soporte": [
+    "telefono"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://deltaprotect.com",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/delta-protect",
+   "datos_revisados": "2026-12-04"
   },
   {
    "slug": "dentalink",
@@ -4839,7 +6263,7 @@
    "fundada": null,
    "verificado": false,
    "precio_desde_mxn": null,
-   "precio_desde_usd": 6,
+   "precio_desde_usd": 5,
    "periodo_precio": "mes",
    "plan_gratis": true,
    "prueba_gratis": null,
@@ -5022,8 +6446,9 @@
    "slug": "enkontrol",
    "nombre": "Enkontrol",
    "que_hace": "ERP para constructoras y desarrolladoras inmobiliarias",
-   "categoria": "Inmobiliario",
+   "categoria": "Construcción",
    "otras_categorias": [
+    "Inmobiliario",
     "Contabilidad"
    ],
    "pais": "México",
@@ -5553,7 +6978,7 @@
     "Stripe"
    ],
    "soporte": [],
-   "puntos_mes": 0,
+   "puntos_mes": 1,
    "sitio_web": "https://facturapi.io",
    "ficha_mexsaas": "https://www.mexsaas.com/p/facturapi",
    "datos_revisados": "2026-10-08"
@@ -5774,7 +7199,7 @@
     "Ozone API"
    ],
    "soporte": [],
-   "puntos_mes": 35,
+   "puntos_mes": 34,
    "sitio_web": "https://finerioconnect.com",
    "ficha_mexsaas": "https://www.mexsaas.com/p/finerio-connect",
    "datos_revisados": "2026-10-01"
@@ -5964,10 +7389,159 @@
     "chat",
     "correo"
    ],
-   "puntos_mes": 81,
+   "puntos_mes": 80,
    "sitio_web": "https://fiscalcloud.mx",
    "ficha_mexsaas": "https://www.mexsaas.com/p/fiscalcloud",
    "datos_revisados": "2026-10-01"
+  },
+  {
+   "slug": "fiscoclic",
+   "nombre": "FiscoClic",
+   "que_hace": "Registro de jornada, control de asistencia y nómina con timbrado para empresas",
+   "categoria": "RH y nómina",
+   "otras_categorias": [],
+   "pais": "México",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": 4490,
+   "precio_desde_usd": null,
+   "periodo_precio": "año",
+   "plan_gratis": null,
+   "prueba_gratis": null,
+   "app_movil": true,
+   "para": [
+    "pymes",
+    "empresas-grandes",
+    "contadores"
+   ],
+   "tareas": [
+    "nomina",
+    "reportes-y-datos"
+   ],
+   "funciones": [
+    "Checador por WhatsApp",
+    "Reconocimiento facial y geocercas",
+    "Cálculo de horas extra",
+    "Timbrado CFDI ilimitado",
+    "Conexión directa a IDSE",
+    "Kiosko sin internet"
+   ],
+   "integraciones": [
+    "SAT",
+    "IMSS IDSE",
+    "SUA",
+    "STP",
+    "Google Sheets",
+    "Slack"
+   ],
+   "soporte": [
+    "whatsapp",
+    "telefono",
+    "correo",
+    "chat"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://fiscoclic.mx",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/fiscoclic",
+   "datos_revisados": "2026-12-04"
+  },
+  {
+   "slug": "fitco",
+   "nombre": "Fitco",
+   "que_hace": "Reservas, membresías y pagos para estudios fitness y gimnasios boutique",
+   "categoria": "Agenda y reservas",
+   "otras_categorias": [
+    "Marketing"
+   ],
+   "pais": "EE.UU.",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": null,
+   "precio_desde_usd": 59,
+   "periodo_precio": "mes",
+   "plan_gratis": false,
+   "prueba_gratis": null,
+   "app_movil": true,
+   "para": [
+    "gimnasios",
+    "pymes"
+   ],
+   "tareas": [
+    "agendar-citas",
+    "pagos-en-linea",
+    "cobrar",
+    "automatizar-marketing"
+   ],
+   "funciones": [
+    "Reservas automáticas de clases",
+    "Membresías en línea",
+    "Clases en vivo y grabadas",
+    "Web y app para alumnos",
+    "Check-in con Wellhub",
+    "Automatización de marketing"
+   ],
+   "integraciones": [
+    "Wellhub",
+    "TotalPass",
+    "Mercado Pago",
+    "Stripe",
+    "ClassPass",
+    "Zoom",
+    "Vimeo",
+    "ZKTeco"
+   ],
+   "soporte": [
+    "whatsapp",
+    "telefono",
+    "correo"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://fitcolatam.com",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/fitco",
+   "datos_revisados": "2026-12-04"
+  },
+  {
+   "slug": "fleet-hr",
+   "nombre": "Fleet HR",
+   "que_hace": "Reclutamiento, psicometría, clima, NOM-035 y evaluaciones de desempeño",
+   "categoria": "RH y nómina",
+   "otras_categorias": [
+    "Analítica y datos"
+   ],
+   "pais": "México",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": null,
+   "precio_desde_usd": null,
+   "periodo_precio": null,
+   "plan_gratis": null,
+   "prueba_gratis": null,
+   "app_movil": null,
+   "para": [],
+   "tareas": [
+    "reclutar",
+    "reportes-y-datos"
+   ],
+   "funciones": [
+    "Pruebas psicométricas",
+    "Encuesta de clima laboral",
+    "Cuestionarios NOM-035",
+    "Evaluación 360°",
+    "Matriz 9 Box",
+    "Planes de carrera y sucesión"
+   ],
+   "integraciones": [],
+   "soporte": [
+    "telefono",
+    "correo"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://fleethr.ai",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/fleet-hr",
+   "datos_revisados": "2026-12-04"
   },
   {
    "slug": "focaltec-workspace",
@@ -6550,6 +8124,100 @@
    "datos_revisados": "2026-10-08"
   },
   {
+   "slug": "gestaprop",
+   "nombre": "GestaProp",
+   "que_hace": "Sistema para hoteles y rentas vacacionales: reservas, tarifas, pagos y CFDI",
+   "categoria": "Hotelería y turismo",
+   "otras_categorias": [
+    "Inmobiliario",
+    "Pagos"
+   ],
+   "pais": "México",
+   "ciudad": "Guadalajara",
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": null,
+   "precio_desde_usd": null,
+   "periodo_precio": null,
+   "plan_gratis": true,
+   "prueba_gratis": true,
+   "app_movil": true,
+   "para": [
+    "hoteles",
+    "inmobiliarias",
+    "pymes"
+   ],
+   "tareas": [
+    "administrar-hotel",
+    "pagos-en-linea",
+    "facturar",
+    "reportes-y-datos"
+   ],
+   "funciones": [
+    "Motor de reservas propio",
+    "Facturación CFDI 4.0",
+    "Planes de tarifas",
+    "Portal de propietarios",
+    "App para personal de piso",
+    "Reservas de grupo"
+   ],
+   "integraciones": [
+    "Booking",
+    "Expedia",
+    "Airbnb",
+    "Getabed.mx",
+    "OXXO",
+    "SPEI"
+   ],
+   "soporte": [
+    "whatsapp"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://gestaprop.com",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/gestaprop",
+   "datos_revisados": "2026-12-04"
+  },
+  {
+   "slug": "getin",
+   "nombre": "Getin",
+   "que_hace": "Conteo de personas y afluencia para medir el desempeño de tiendas físicas",
+   "categoria": "Analítica y datos",
+   "otras_categorias": [],
+   "pais": "México",
+   "ciudad": "CDMX",
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": null,
+   "precio_desde_usd": null,
+   "periodo_precio": null,
+   "plan_gratis": null,
+   "prueba_gratis": null,
+   "app_movil": null,
+   "para": [
+    "empresas-grandes"
+   ],
+   "tareas": [
+    "reportes-y-datos"
+   ],
+   "funciones": [
+    "Conteo de personas que entran",
+    "Tráfico frente a la tienda",
+    "Filtro de empleados y proveedores",
+    "Horas pico y zonas calientes",
+    "Tiempo de permanencia",
+    "Semáforo de aforo en tiempo real"
+   ],
+   "integraciones": [],
+   "soporte": [
+    "telefono",
+    "correo"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://getin.mx",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/getin",
+   "datos_revisados": "2026-12-04"
+  },
+  {
    "slug": "getnet-mexico",
    "nombre": "Getnet México",
    "que_hace": "Terminales, pasarela y links de pago de Santander",
@@ -6590,7 +8258,7 @@
    "soporte": [
     "whatsapp"
    ],
-   "puntos_mes": 1,
+   "puntos_mes": 0,
    "sitio_web": "https://getnet.net",
    "ficha_mexsaas": "https://www.mexsaas.com/p/getnet-mexico",
    "datos_revisados": "2026-10-08"
@@ -7092,6 +8760,43 @@
    "datos_revisados": "2026-11-19"
   },
   {
+   "slug": "hireline",
+   "nombre": "Hireline",
+   "que_hace": "Bolsa de trabajo de talento tecnológico con base de CVs para reclutadores",
+   "categoria": "RH y nómina",
+   "otras_categorias": [],
+   "pais": "México",
+   "ciudad": "Querétaro",
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": 1090,
+   "precio_desde_usd": null,
+   "periodo_precio": "pago único",
+   "plan_gratis": null,
+   "prueba_gratis": null,
+   "app_movil": null,
+   "para": [],
+   "tareas": [
+    "reclutar"
+   ],
+   "funciones": [
+    "Vacantes solo para perfiles TI",
+    "Búsqueda en base de CVs",
+    "Sugerencias de candidatos con IA",
+    "Perfil de empresa",
+    "Feria de empleo virtual",
+    "Headhunting de TI"
+   ],
+   "integraciones": [],
+   "soporte": [
+    "whatsapp"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://hireline.io",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/hireline",
+   "datos_revisados": "2026-12-04"
+  },
+  {
    "slug": "hubb",
    "nombre": "HUBB",
    "que_hace": "Videos UGC para anuncios hechos por creadores",
@@ -7279,6 +8984,59 @@
    "sitio_web": "https://humand.co",
    "ficha_mexsaas": "https://www.mexsaas.com/p/humand",
    "datos_revisados": "2026-10-08"
+  },
+  {
+   "slug": "hydraship",
+   "nombre": "Hydraship",
+   "que_hace": "Solución logística para cada negocio",
+   "categoria": "Logística y envíos",
+   "otras_categorias": [],
+   "pais": "México",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": 9999,
+   "precio_desde_usd": null,
+   "periodo_precio": null,
+   "plan_gratis": true,
+   "prueba_gratis": null,
+   "app_movil": null,
+   "para": [
+    "pymes",
+    "startups",
+    "tiendas-en-linea"
+   ],
+   "tareas": [
+    "cobrar",
+    "agendar-citas",
+    "administrar-hotel"
+   ],
+   "funciones": [
+    "Integración de múltiples paqueterías",
+    "Reportes detallados",
+    "Rastreo en tiempo real",
+    "Alertas de sobrepeso",
+    "Generación de guías en 3 clics",
+    "Asistente logístico en WhatsApp"
+   ],
+   "integraciones": [
+    "WhatsApp",
+    "Shopify",
+    "PayPal",
+    "Stripe",
+    "SAT",
+    "Zapier",
+    "BigCommerce",
+    "WooCommerce"
+   ],
+   "soporte": [
+    "whatsapp",
+    "correo"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://hydraship.com",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/hydraship",
+   "datos_revisados": "2026-12-01"
   },
   {
    "slug": "hydrobit",
@@ -7500,6 +9258,57 @@
    "datos_revisados": "2026-10-08"
   },
   {
+   "slug": "intelisis-construccion",
+   "nombre": "Intelisis Inmobiliaria y Construcción",
+   "que_hace": "ERP mexicano para constructoras y desarrolladoras inmobiliarias",
+   "categoria": "Construcción",
+   "otras_categorias": [
+    "Inmobiliario",
+    "Contabilidad"
+   ],
+   "pais": "México",
+   "ciudad": "CDMX",
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": null,
+   "precio_desde_usd": null,
+   "periodo_precio": null,
+   "plan_gratis": false,
+   "prueba_gratis": null,
+   "app_movil": null,
+   "para": [
+    "constructoras",
+    "inmobiliarias",
+    "empresas-grandes"
+   ],
+   "tareas": [
+    "gestionar-proyectos",
+    "facturar",
+    "contabilidad",
+    "firmar-contratos",
+    "reportes-y-datos"
+   ],
+   "funciones": [
+    "Control de costos de obra",
+    "Planogramas de inmuebles",
+    "Contratos de obra y compra",
+    "Mantenimiento preventivo y correctivo",
+    "Tesorería y cobranza",
+    "Facturación electrónica CFDI"
+   ],
+   "integraciones": [
+    "Tableau"
+   ],
+   "soporte": [
+    "telefono",
+    "whatsapp"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://intelisis.com",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/intelisis-construccion",
+   "datos_revisados": "2026-12-04"
+  },
+  {
    "slug": "intelliskool",
    "nombre": "IntelliSkool",
    "que_hace": "Transforma la gestión escolar",
@@ -7629,7 +9438,7 @@
     "whatsapp",
     "correo"
    ],
-   "puntos_mes": 0,
+   "puntos_mes": 1,
    "sitio_web": "https://jaak.ai",
    "ficha_mexsaas": "https://www.mexsaas.com/p/jaak",
    "datos_revisados": "2026-10-08"
@@ -7921,6 +9730,52 @@
    "sitio_web": "https://kapital.com",
    "ficha_mexsaas": "https://www.mexsaas.com/p/kapital",
    "datos_revisados": "2026-10-01"
+  },
+  {
+   "slug": "kaptik",
+   "nombre": "Kaptik",
+   "que_hace": "Facturación de tickets por WhatsApp",
+   "categoria": "Pagos",
+   "otras_categorias": [],
+   "pais": "México",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": 3,
+   "precio_desde_usd": null,
+   "periodo_precio": "por uso",
+   "plan_gratis": false,
+   "prueba_gratis": true,
+   "app_movil": null,
+   "para": [
+    "freelancers",
+    "pymes"
+   ],
+   "tareas": [
+    "facturar",
+    "enviar-paquetes",
+    "atencion-clientes"
+   ],
+   "funciones": [
+    "Facturación por WhatsApp",
+    "Sin mensualidad",
+    "Pago por factura entregada",
+    "Soporte dedicado",
+    "Planes con prueba gratuita",
+    "Confidencialidad de datos"
+   ],
+   "integraciones": [
+    "WhatsApp",
+    "Stripe"
+   ],
+   "soporte": [
+    "whatsapp",
+    "correo"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://kaptik.com.mx",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/kaptik",
+   "datos_revisados": "2026-11-25"
   },
   {
    "slug": "kiban",
@@ -8349,6 +10204,55 @@
    "datos_revisados": "2026-10-01"
   },
   {
+   "slug": "konta",
+   "nombre": "Konta",
+   "que_hace": "Contabilidad con contadores, facturación CFDI y visor fiscal del SAT",
+   "categoria": "Contabilidad",
+   "otras_categorias": [
+    "Inteligencia artificial"
+   ],
+   "pais": "México",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": 50,
+   "precio_desde_usd": null,
+   "periodo_precio": "mes",
+   "plan_gratis": true,
+   "prueba_gratis": null,
+   "app_movil": null,
+   "para": [
+    "pymes",
+    "freelancers",
+    "tiendas-en-linea"
+   ],
+   "tareas": [
+    "contabilidad",
+    "facturar",
+    "automatizar-con-ia"
+   ],
+   "funciones": [
+    "Visor fiscal sincronizado con el SAT",
+    "Declaraciones revisadas por contadores",
+    "Facturación CFDI con validador",
+    "Factura tu ticket con IA",
+    "Pago de impuestos en línea",
+    "Calculadoras de IVA e ISR"
+   ],
+   "integraciones": [
+    "SAT"
+   ],
+   "soporte": [
+    "whatsapp",
+    "telefono",
+    "correo"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://konta.com",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/konta",
+   "datos_revisados": "2026-12-04"
+  },
+  {
    "slug": "kontempo",
    "nombre": "Kontempo",
    "que_hace": "Crédito comercial B2B para vender a plazos",
@@ -8385,6 +10289,47 @@
    "sitio_web": "https://kontempo.io",
    "ficha_mexsaas": "https://www.mexsaas.com/p/kontempo",
    "datos_revisados": "2026-10-01"
+  },
+  {
+   "slug": "kotiza-mx",
+   "nombre": "Kotiza.mx",
+   "que_hace": "Cotizaciones online gratis",
+   "categoria": "Contabilidad",
+   "otras_categorias": [],
+   "pais": "México",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": 99,
+   "precio_desde_usd": null,
+   "periodo_precio": "mes",
+   "plan_gratis": true,
+   "prueba_gratis": null,
+   "app_movil": true,
+   "para": [
+    "freelancers",
+    "pymes"
+   ],
+   "tareas": [],
+   "funciones": [
+    "Personalización con logo",
+    "Interfaz intuitiva",
+    "Múltiples plantillas",
+    "Soporte para anticipos",
+    "Generación en minutos",
+    "Compatible con celular"
+   ],
+   "integraciones": [
+    "WhatsApp"
+   ],
+   "soporte": [
+    "chat",
+    "correo"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://kotiza.mx",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/kotiza-mx",
+   "datos_revisados": "2026-12-04"
   },
   {
    "slug": "kredfeed",
@@ -8591,6 +10536,48 @@
    "datos_revisados": "2026-10-08"
   },
   {
+   "slug": "lapieza",
+   "nombre": "LaPieza",
+   "que_hace": "ATS con publicación gratuita de vacantes, más headhunting y RPO",
+   "categoria": "RH y nómina",
+   "otras_categorias": [],
+   "pais": "México",
+   "ciudad": "CDMX",
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": null,
+   "precio_desde_usd": null,
+   "periodo_precio": null,
+   "plan_gratis": true,
+   "prueba_gratis": null,
+   "app_movil": null,
+   "para": [],
+   "tareas": [
+    "reclutar"
+   ],
+   "funciones": [
+    "Publicación de vacantes gratis",
+    "Multiposteo en 15+ bolsas",
+    "Recomendación de perfiles con IA",
+    "Página de empleos propia",
+    "Usuarios ilimitados",
+    "Extensión de Chrome"
+   ],
+   "integraciones": [
+    "LinkedIn",
+    "Indeed",
+    "WhatsApp"
+   ],
+   "soporte": [
+    "correo",
+    "telefono"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://lapieza.io",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/lapieza",
+   "datos_revisados": "2026-12-04"
+  },
+  {
    "slug": "lapzo",
    "nombre": "Lapzo",
    "que_hace": "Capacitación, desempeño y desarrollo de talento",
@@ -8780,6 +10767,110 @@
    "sitio_web": "https://lealify.com",
    "ficha_mexsaas": "https://www.mexsaas.com/p/lealify",
    "datos_revisados": "2026-11-08"
+  },
+  {
+   "slug": "lebane",
+   "nombre": "Lebane",
+   "que_hace": "Obra, compras y finanzas de constructoras y desarrolladoras",
+   "categoria": "Construcción",
+   "otras_categorias": [
+    "Inmobiliario",
+    "Finanzas"
+   ],
+   "pais": "Argentina",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": null,
+   "precio_desde_usd": null,
+   "periodo_precio": null,
+   "plan_gratis": false,
+   "prueba_gratis": null,
+   "app_movil": null,
+   "para": [
+    "constructoras",
+    "inmobiliarias"
+   ],
+   "tareas": [
+    "gestionar-proyectos",
+    "gastos-empresa",
+    "reportes-y-datos",
+    "automatizar-con-ia"
+   ],
+   "funciones": [
+    "Control presupuestal por partida",
+    "Estimaciones con fondo de garantía",
+    "Requisiciones y órdenes de compra",
+    "Descarga de CFDI del SAT",
+    "Pagos mixtos por partida",
+    "Conector MCP para IA"
+   ],
+   "integraciones": [
+    "SAT",
+    "Opus",
+    "Neodata",
+    "Excel",
+    "Claude",
+    "ChatGPT"
+   ],
+   "soporte": [],
+   "puntos_mes": 0,
+   "sitio_web": "https://lebane.app",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/lebane",
+   "datos_revisados": "2026-12-04"
+  },
+  {
+   "slug": "lefort",
+   "nombre": "Lefort",
+   "que_hace": "Alta de clientes y proveedores, cobranza y conciliación automáticas B2B",
+   "categoria": "Finanzas",
+   "otras_categorias": [
+    "Ventas y CRM"
+   ],
+   "pais": "México",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": null,
+   "precio_desde_usd": null,
+   "periodo_precio": null,
+   "plan_gratis": null,
+   "prueba_gratis": null,
+   "app_movil": null,
+   "para": [
+    "empresas-grandes"
+   ],
+   "tareas": [
+    "cobrar",
+    "facturar",
+    "atender-whatsapp",
+    "automatizar-con-ia"
+   ],
+   "funciones": [
+    "Alta de clientes con validación fiscal",
+    "Alta de proveedores y listas negras",
+    "Identificación de pagos y conciliación",
+    "Intercambio de órdenes y facturas",
+    "Ventas por WhatsApp con IA",
+    "Validación de cuentas bancarias"
+   ],
+   "integraciones": [
+    "SAP",
+    "Oracle",
+    "Odoo",
+    "Salesforce",
+    "HubSpot",
+    "Power BI",
+    "Stripe",
+    "Mercado Pago"
+   ],
+   "soporte": [
+    "correo"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://lefort.io",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/lefort",
+   "datos_revisados": "2026-12-04"
   },
   {
    "slug": "legalario",
@@ -9008,6 +11099,50 @@
    "sitio_web": "https://lexgo.com.mx",
    "ficha_mexsaas": "https://www.mexsaas.com/p/lexgo",
    "datos_revisados": "2026-10-08"
+  },
+  {
+   "slug": "licitazo",
+   "nombre": "Licitazo",
+   "que_hace": "Consulta licitaciones en México",
+   "categoria": "Ventas y CRM",
+   "otras_categorias": [],
+   "pais": "México",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": 599,
+   "precio_desde_usd": null,
+   "periodo_precio": "mes",
+   "plan_gratis": true,
+   "prueba_gratis": true,
+   "app_movil": null,
+   "para": [
+    "constructoras",
+    "pymes",
+    "freelancers"
+   ],
+   "tareas": [
+    "cobrar",
+    "atencion-clientes",
+    "agendar-citas"
+   ],
+   "funciones": [
+    "Alertas en tiempo real",
+    "Reportes semanales",
+    "Vínculos a publicaciones oficiales"
+   ],
+   "integraciones": [
+    "Stripe",
+    "SAT",
+    "WhatsApp"
+   ],
+   "soporte": [
+    "correo"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://licitazo.com",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/licitazo",
+   "datos_revisados": "2026-11-28"
   },
   {
    "slug": "linear",
@@ -9287,6 +11422,59 @@
    "datos_revisados": "2026-10-08"
   },
   {
+   "slug": "logup",
+   "nombre": "LogUp",
+   "que_hace": "Bitácora, estimaciones y gasto de obra para despachos y constructoras",
+   "categoria": "Construcción",
+   "otras_categorias": [],
+   "pais": "México",
+   "ciudad": "Querétaro",
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": 209,
+   "precio_desde_usd": null,
+   "periodo_precio": "mes",
+   "plan_gratis": false,
+   "prueba_gratis": true,
+   "app_movil": false,
+   "para": [
+    "arquitectos",
+    "constructoras",
+    "pymes"
+   ],
+   "tareas": [
+    "gestionar-proyectos",
+    "gastos-empresa",
+    "atender-whatsapp",
+    "automatizar-con-ia"
+   ],
+   "funciones": [
+    "Bitácora de obra",
+    "Presupuesto contra gasto real",
+    "Estimaciones con acumulado",
+    "Control de destajos",
+    "Registro por WhatsApp",
+    "Importa archivos de Opus y Neodata"
+   ],
+   "integraciones": [
+    "WhatsApp",
+    "Google Calendar",
+    "Apple Calendar",
+    "Excel",
+    "Opus",
+    "Neodata",
+    "MS Project"
+   ],
+   "soporte": [
+    "whatsapp",
+    "correo"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://logup.app",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/logup",
+   "datos_revisados": "2026-12-04"
+  },
+  {
    "slug": "loom",
    "nombre": "Loom",
    "que_hace": "Graba y comparte videos de pantalla con tu equipo",
@@ -9525,6 +11713,43 @@
    "datos_revisados": "2026-11-19"
   },
   {
+   "slug": "magokoro",
+   "nombre": "Magokoro",
+   "que_hace": "Desarrollo de Apps Móviles y Software en México",
+   "categoria": "Desarrollo y APIs",
+   "otras_categorias": [],
+   "pais": "México",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": null,
+   "precio_desde_usd": null,
+   "periodo_precio": null,
+   "plan_gratis": null,
+   "prueba_gratis": null,
+   "app_movil": null,
+   "para": [
+    "pymes",
+    "startups",
+    "consultorios-medicos"
+   ],
+   "tareas": [],
+   "funciones": [
+    "Desarrollo para iOS y Android",
+    "Consultoría en IA",
+    "Creación de software a medida"
+   ],
+   "integraciones": [],
+   "soporte": [
+    "correo",
+    "whatsapp"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://magokoro.mx",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/magokoro",
+   "datos_revisados": "2026-11-30"
+  },
+  {
    "slug": "mailchimp",
    "nombre": "Mailchimp",
    "que_hace": "Email marketing y automatizaciones para negocios y tiendas en línea",
@@ -9566,6 +11791,111 @@
    "sitio_web": "https://mailchimp.com",
    "ficha_mexsaas": "https://www.mexsaas.com/p/mailchimp",
    "datos_revisados": "2026-10-08"
+  },
+  {
+   "slug": "mapex",
+   "nombre": "Mapex",
+   "que_hace": "Sistemas MES para fábricas inteligentes",
+   "categoria": "Desarrollo y APIs",
+   "otras_categorias": [],
+   "pais": "España",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": null,
+   "precio_desde_usd": null,
+   "periodo_precio": null,
+   "plan_gratis": null,
+   "prueba_gratis": null,
+   "app_movil": null,
+   "para": [
+    "constructoras",
+    "pymes",
+    "fabricas"
+   ],
+   "tareas": [
+    "facturar",
+    "monitorear-produccion",
+    "reportes-y-datos"
+   ],
+   "funciones": [
+    "Digitalización de procesos industriales",
+    "Integración con sistemas ERP",
+    "Mejora de productividad en tiempo real",
+    "Control de calidad y trazabilidad",
+    "Optimización de recursos",
+    "Fábrica 100% paperless"
+   ],
+   "integraciones": [
+    "SAP",
+    "Oracle",
+    "Microsoft Dynamics",
+    "IBM",
+    "Siemens",
+    "Odoo",
+    "Infor",
+    "Salesforce"
+   ],
+   "soporte": [
+    "correo",
+    "telefono"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://mapex.io",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/mapex",
+   "datos_revisados": "2026-12-06"
+  },
+  {
+   "slug": "maslow",
+   "nombre": "Maslow",
+   "que_hace": "Beneficios flexibles, reconocimientos e incentivos para colaboradores",
+   "categoria": "RH y nómina",
+   "otras_categorias": [
+    "Marketing"
+   ],
+   "pais": "México",
+   "ciudad": "CDMX",
+   "fundada": 2022,
+   "verificado": false,
+   "precio_desde_mxn": null,
+   "precio_desde_usd": null,
+   "periodo_precio": null,
+   "plan_gratis": null,
+   "prueba_gratis": null,
+   "app_movil": true,
+   "para": [
+    "empresas-grandes"
+   ],
+   "tareas": [
+    "beneficios-empleados",
+    "lealtad-clientes"
+   ],
+   "funciones": [
+    "Beneficios flexibles",
+    "Club de descuentos",
+    "Reconocimientos con puntos",
+    "Cálculo de comisiones e incentivos",
+    "Marca blanca",
+    "App iOS y Android"
+   ],
+   "integraciones": [
+    "Workday",
+    "BambooHR",
+    "SAP SuccessFactors",
+    "Personio",
+    "Slack",
+    "Microsoft Teams",
+    "Google Workspace",
+    "Microsoft Entra ID"
+   ],
+   "soporte": [
+    "telefono",
+    "correo"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://maslow.hr",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/maslow",
+   "datos_revisados": "2026-12-04"
   },
   {
    "slug": "mattilda",
@@ -9651,6 +11981,49 @@
    "sitio_web": "https://mecanicamaestra.com",
    "ficha_mexsaas": "https://www.mexsaas.com/p/mecanicamaestra",
    "datos_revisados": "2026-10-18"
+  },
+  {
+   "slug": "meda",
+   "nombre": "Medá",
+   "que_hace": "Billetera empresarial con SPEI, pagos a proveedores y control de gastos",
+   "categoria": "Finanzas",
+   "otras_categorias": [
+    "Pagos"
+   ],
+   "pais": "México",
+   "ciudad": "CDMX",
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": null,
+   "precio_desde_usd": null,
+   "periodo_precio": null,
+   "plan_gratis": null,
+   "prueba_gratis": null,
+   "app_movil": true,
+   "para": [
+    "pymes"
+   ],
+   "tareas": [
+    "gastos-empresa",
+    "reportes-y-datos"
+   ],
+   "funciones": [
+    "Transferencias SPEI al instante",
+    "Pagos a proveedores y colaboradores",
+    "Control de gastos con reportes",
+    "Estados de cuenta descargables",
+    "Plataforma web para empresas",
+    "Regulada por la CNBV"
+   ],
+   "integraciones": [],
+   "soporte": [
+    "telefono",
+    "correo"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://meda.com.mx",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/meda",
+   "datos_revisados": "2026-12-04"
   },
   {
    "slug": "meddi",
@@ -9877,6 +12250,50 @@
    "datos_revisados": "2026-11-14"
   },
   {
+   "slug": "medpal",
+   "nombre": "MedPal",
+   "que_hace": "Facturación y cobranza de honorarios para médicos",
+   "categoria": "Salud",
+   "otras_categorias": [
+    "Finanzas"
+   ],
+   "pais": "México",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": null,
+   "precio_desde_usd": null,
+   "periodo_precio": null,
+   "plan_gratis": null,
+   "prueba_gratis": null,
+   "app_movil": null,
+   "para": [
+    "consultorios-medicos"
+   ],
+   "tareas": [
+    "facturar",
+    "cobrar",
+    "reportes-y-datos"
+   ],
+   "funciones": [
+    "Cobranza de honorarios médicos",
+    "Generación de facturas",
+    "Complementos de pago",
+    "Seguimiento de cuentas por cobrar",
+    "Reportes y estadísticas de ingresos"
+   ],
+   "integraciones": [],
+   "soporte": [
+    "whatsapp",
+    "telefono",
+    "correo"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://medpal.mx",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/medpal",
+   "datos_revisados": "2026-12-04"
+  },
+  {
    "slug": "mendel",
    "nombre": "Mendel",
    "que_hace": "Tarjetas corporativas y gastos",
@@ -10052,7 +12469,7 @@
    "soporte": [
     "correo"
    ],
-   "puntos_mes": 501,
+   "puntos_mes": 175,
    "sitio_web": "https://mesivia.com",
    "ficha_mexsaas": "https://www.mexsaas.com/p/mesivia",
    "datos_revisados": "2026-11-02"
@@ -10438,7 +12855,7 @@
    ],
    "integraciones": [],
    "soporte": [],
-   "puntos_mes": 67,
+   "puntos_mes": 65,
    "sitio_web": "https://minu.mx",
    "ficha_mexsaas": "https://www.mexsaas.com/p/minu",
    "datos_revisados": "2026-10-01"
@@ -10709,6 +13126,58 @@
    "datos_revisados": "2026-10-01"
   },
   {
+   "slug": "monto",
+   "nombre": "Monto",
+   "que_hace": "Beneficios para empleados por módulos: adelantos, descuentos y salud",
+   "categoria": "RH y nómina",
+   "otras_categorias": [
+    "Finanzas"
+   ],
+   "pais": "México",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": null,
+   "precio_desde_usd": null,
+   "periodo_precio": null,
+   "plan_gratis": null,
+   "prueba_gratis": null,
+   "app_movil": true,
+   "para": [
+    "pymes",
+    "empresas-grandes"
+   ],
+   "tareas": [
+    "beneficios-empleados"
+   ],
+   "funciones": [
+    "Adelanto de salario",
+    "Créditos vía nómina",
+    "Descuentos en gasolina y súper",
+    "Consultas médicas virtuales",
+    "Tienda de recompensas",
+    "Módulos por empleado"
+   ],
+   "integraciones": [
+    "SAP",
+    "Oracle",
+    "CONTPAQi",
+    "Nomilinea",
+    "FORTIA",
+    "SICOSS",
+    "Intelexion",
+    "SONARH"
+   ],
+   "soporte": [
+    "whatsapp",
+    "correo"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://monto.mx",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/monto",
+   "datos_revisados": "2026-12-04"
+  },
+  {
    "slug": "moonflow",
    "nombre": "Moonflow",
    "que_hace": "Cobranza con agentes de IA por WhatsApp, correo y llamadas",
@@ -10761,6 +13230,95 @@
    "datos_revisados": "2026-10-08"
   },
   {
+   "slug": "moradauno",
+   "nombre": "MoradaUno",
+   "que_hace": "Investigación de inquilinos y protección de renta para asesores y propietarios",
+   "categoria": "Inmobiliario",
+   "otras_categorias": [
+    "Seguros",
+    "Legal"
+   ],
+   "pais": "México",
+   "ciudad": "CDMX",
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": 1199,
+   "precio_desde_usd": null,
+   "periodo_precio": "por uso",
+   "plan_gratis": null,
+   "prueba_gratis": null,
+   "app_movil": true,
+   "para": [
+    "inmobiliarias"
+   ],
+   "tareas": [
+    "firmar-contratos"
+   ],
+   "funciones": [
+    "Investigación de inquilinos en 24 h",
+    "Protección de renta hasta 12 meses",
+    "Contrato y firma electrónica",
+    "Asesoría legal hasta recuperar",
+    "App para asesores inmobiliarios",
+    "Seguro de hogar"
+   ],
+   "integraciones": [
+    "Buró de Crédito"
+   ],
+   "soporte": [
+    "telefono",
+    "whatsapp",
+    "correo",
+    "chat"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://moradauno.com.mx",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/moradauno",
+   "datos_revisados": "2026-12-04"
+  },
+  {
+   "slug": "morhe-digital",
+   "nombre": "Morhe Digital",
+   "que_hace": "Digitaliza tu PYME y genera + Beneficio",
+   "categoria": "Desarrollo y APIs",
+   "otras_categorias": [],
+   "pais": "España",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": null,
+   "precio_desde_usd": null,
+   "periodo_precio": null,
+   "plan_gratis": null,
+   "prueba_gratis": true,
+   "app_movil": null,
+   "para": [
+    "pymes",
+    "startups",
+    "freelancers"
+   ],
+   "tareas": [
+    "gestionar-proyectos"
+   ],
+   "funciones": [
+    "Asesoría gratuita",
+    "Análisis de procesos",
+    "Soluciones personalizadas",
+    "Desarrollo web",
+    "Alojamiento seguro",
+    "ERP para PYMES"
+   ],
+   "integraciones": [],
+   "soporte": [
+    "correo",
+    "telefono"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://morhe.xyz",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/morhe-digital",
+   "datos_revisados": "2026-12-01"
+  },
+  {
    "slug": "motive",
    "nombre": "Motive",
    "que_hace": "Gestión de flotas con GPS, dashcams con IA y paro de motor remoto",
@@ -10803,6 +13361,85 @@
    "sitio_web": "https://gomotive.com",
    "ficha_mexsaas": "https://www.mexsaas.com/p/motive",
    "datos_revisados": "2026-11-19"
+  },
+  {
+   "slug": "mp-nomina-360",
+   "nombre": "MP Nómina 360",
+   "que_hace": "Cálculo y gestión de nómina para 2026",
+   "categoria": "RH y nómina",
+   "otras_categorias": [],
+   "pais": "México",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": null,
+   "precio_desde_usd": null,
+   "periodo_precio": null,
+   "plan_gratis": null,
+   "prueba_gratis": null,
+   "app_movil": null,
+   "para": [
+    "constructoras",
+    "pymes",
+    "freelancers"
+   ],
+   "tareas": [
+    "nomina",
+    "reportes-y-datos",
+    "atencion-clientes"
+   ],
+   "funciones": [
+    "Cálculo de nómina en línea",
+    "Exportación de reportes en PDF",
+    "Parámetros fiscales actualizados"
+   ],
+   "integraciones": [
+    "SAT",
+    "WhatsApp"
+   ],
+   "soporte": [
+    "correo",
+    "chat"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://mp-sdi-sbc.despachocontable-tgz.chatgpt.site",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/mp-nomina-360",
+   "datos_revisados": "2026-11-23"
+  },
+  {
+   "slug": "mp-servicios-generales-e-integrales",
+   "nombre": "MP Servicios Generales e Integrales",
+   "que_hace": "Información fiscal, nómina y comunicación conectadas",
+   "categoria": "RH y nómina",
+   "otras_categorias": [],
+   "pais": "México",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": null,
+   "precio_desde_usd": null,
+   "periodo_precio": null,
+   "plan_gratis": null,
+   "prueba_gratis": true,
+   "app_movil": null,
+   "para": [],
+   "tareas": [
+    "contabilidad",
+    "atencion-clientes"
+   ],
+   "funciones": [
+    "Acceso seguro",
+    "Datos por cliente",
+    "Control en tiempo real"
+   ],
+   "integraciones": [],
+   "soporte": [
+    "whatsapp"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://mpservicios.online",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/mp-servicios-generales-e-integrales",
+   "datos_revisados": "2026-11-23"
   },
   {
    "slug": "multivende",
@@ -10947,6 +13584,51 @@
    "datos_revisados": "2026-11-21"
   },
   {
+   "slug": "muvit",
+   "nombre": "Muvit",
+   "que_hace": "Viajes, Carta Porte y rastreo de camiones para transportistas y embarcadores",
+   "categoria": "Logística y envíos",
+   "otras_categorias": [
+    "Movilidad"
+   ],
+   "pais": "México",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": 240,
+   "precio_desde_usd": null,
+   "periodo_precio": "mes",
+   "plan_gratis": true,
+   "prueba_gratis": true,
+   "app_movil": true,
+   "para": [
+    "transportistas",
+    "pymes"
+   ],
+   "tareas": [
+    "enviar-paquetes",
+    "facturar",
+    "reportes-y-datos"
+   ],
+   "funciones": [
+    "Carta Porte y factura",
+    "App gratis para operadores",
+    "Ubicación en vivo de la carga",
+    "Evidencias de entrega con foto",
+    "GPS, sensores y cámaras con IA",
+    "Botón SOS y reporte de extorsión"
+   ],
+   "integraciones": [],
+   "soporte": [
+    "whatsapp",
+    "correo"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://muvit.com",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/muvit",
+   "datos_revisados": "2026-12-04"
+  },
+  {
    "slug": "mybusiness-pos",
    "nombre": "MyBusiness POS",
    "que_hace": "Punto de venta, inventario y facturación para comercios",
@@ -11037,8 +13719,9 @@
    "slug": "neodata",
    "nombre": "Neodata",
    "que_hace": "Presupuestos de obra y precios unitarios",
-   "categoria": "Inmobiliario",
+   "categoria": "Construcción",
    "otras_categorias": [
+    "Inmobiliario",
     "Contabilidad"
    ],
    "pais": "México",
@@ -11116,10 +13799,59 @@
     "correo",
     "telefono"
    ],
-   "puntos_mes": 1,
+   "puntos_mes": 0,
    "sitio_web": "https://neogaleno.com",
    "ficha_mexsaas": "https://www.mexsaas.com/p/neogaleno",
    "datos_revisados": "2026-10-08"
+  },
+  {
+   "slug": "nerds-ai",
+   "nombre": "Nerds",
+   "que_hace": "Agentes de IA por WhatsApp y voz para atención, ventas y cobranza",
+   "categoria": "Atención a clientes",
+   "otras_categorias": [
+    "WhatsApp y chat",
+    "Inteligencia artificial"
+   ],
+   "pais": "México",
+   "ciudad": null,
+   "fundada": 2017,
+   "verificado": false,
+   "precio_desde_mxn": null,
+   "precio_desde_usd": null,
+   "periodo_precio": null,
+   "plan_gratis": null,
+   "prueba_gratis": null,
+   "app_movil": null,
+   "para": [
+    "empresas-grandes"
+   ],
+   "tareas": [
+    "atender-whatsapp",
+    "atencion-clientes",
+    "automatizar-con-ia",
+    "cobrar",
+    "automatizar-marketing"
+   ],
+   "funciones": [
+    "Agentes de IA autónomos",
+    "Agentes de voz",
+    "Constructor de flujos sin código",
+    "Contact center con agentes humanos",
+    "Campañas de mensajes",
+    "Pagos conversacionales"
+   ],
+   "integraciones": [
+    "WhatsApp",
+    "Meta"
+   ],
+   "soporte": [
+    "correo"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://nerds.ai",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/nerds-ai",
+   "datos_revisados": "2026-12-04"
   },
   {
    "slug": "netpay",
@@ -11738,6 +14470,45 @@
    "datos_revisados": "2026-10-08"
   },
   {
+   "slug": "obralink",
+   "nombre": "ObraLink",
+   "que_hace": "Medición automática del avance de obra y resistencia del concreto",
+   "categoria": "Construcción",
+   "otras_categorias": [],
+   "pais": "Chile",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": null,
+   "precio_desde_usd": null,
+   "periodo_precio": null,
+   "plan_gratis": false,
+   "prueba_gratis": null,
+   "app_movil": null,
+   "para": [
+    "constructoras",
+    "empresas-grandes"
+   ],
+   "tareas": [
+    "gestionar-proyectos",
+    "reportes-y-datos"
+   ],
+   "funciones": [
+    "Medición automática de avance",
+    "Sensores de resistencia del concreto",
+    "Seguimiento de acabados",
+    "Datos compartidos con concreteras",
+    "Planificación diaria de obra",
+    "Trabajo sobre modelo BIM"
+   ],
+   "integraciones": [],
+   "soporte": [],
+   "puntos_mes": 0,
+   "sitio_web": "https://obralink.com",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/obralink",
+   "datos_revisados": "2026-12-04"
+  },
+  {
    "slug": "octapus",
    "nombre": "Octapus",
    "que_hace": "Monitoreo de vulnerabilidades y ciberseguridad",
@@ -11931,8 +14702,9 @@
    "slug": "opus-ecosoft",
    "nombre": "OPUS",
    "que_hace": "Presupuestos, planeación y costos de obra",
-   "categoria": "Inmobiliario",
+   "categoria": "Construcción",
    "otras_categorias": [
+    "Inmobiliario",
     "Contabilidad"
    ],
    "pais": "México",
@@ -12057,6 +14829,55 @@
    "sitio_web": "https://orkestapay.com",
    "ficha_mexsaas": "https://www.mexsaas.com/p/orkestapay",
    "datos_revisados": "2026-10-01"
+  },
+  {
+   "slug": "otif",
+   "nombre": "OTIF",
+   "que_hace": "Cotiza, reserva y rastrea envíos terrestres, marítimos y aéreos",
+   "categoria": "Logística y envíos",
+   "otras_categorias": [
+    "Inteligencia artificial"
+   ],
+   "pais": "México",
+   "ciudad": "Monterrey",
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": null,
+   "precio_desde_usd": null,
+   "periodo_precio": null,
+   "plan_gratis": true,
+   "prueba_gratis": null,
+   "app_movil": null,
+   "para": [
+    "transportistas",
+    "pymes"
+   ],
+   "tareas": [
+    "enviar-paquetes",
+    "automatizar-con-ia",
+    "reportes-y-datos"
+   ],
+   "funciones": [
+    "Cotizaciones de flete al instante",
+    "Reserva de capacidad",
+    "Sensores de temperatura e impactos",
+    "Llegadas estimadas con IA",
+    "Verificación de documentos con IA",
+    "Inspección de carga en origen"
+   ],
+   "integraciones": [
+    "SAP",
+    "Odoo"
+   ],
+   "soporte": [
+    "telefono",
+    "whatsapp",
+    "correo"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://otif.mx",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/otif",
+   "datos_revisados": "2026-12-04"
   },
   {
    "slug": "pakke",
@@ -12296,6 +15117,52 @@
    "sitio_web": "https://paypal.com",
    "ficha_mexsaas": "https://www.mexsaas.com/p/paypal",
    "datos_revisados": "2026-10-08"
+  },
+  {
+   "slug": "perfilan",
+   "nombre": "Perfilan",
+   "que_hace": "Califica y da seguimiento a leads inmobiliarios para agendar más citas",
+   "categoria": "Inmobiliario",
+   "otras_categorias": [
+    "Ventas y CRM"
+   ],
+   "pais": "México",
+   "ciudad": "San Luis Potosí",
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": null,
+   "precio_desde_usd": null,
+   "periodo_precio": null,
+   "plan_gratis": null,
+   "prueba_gratis": null,
+   "app_movil": null,
+   "para": [
+    "inmobiliarias"
+   ],
+   "tareas": [
+    "crm-ventas",
+    "reportes-y-datos"
+   ],
+   "funciones": [
+    "Calificación de leads de 0 a 100",
+    "App de seguimiento Prospectan",
+    "Secuencias de llamada y WhatsApp",
+    "Grabación de llamadas",
+    "Tablero de desempeño por prospectador",
+    "Sincronización con el CRM"
+   ],
+   "integraciones": [
+    "Aircall",
+    "WhatsApp"
+   ],
+   "soporte": [
+    "whatsapp",
+    "telefono"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://perfilan.com",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/perfilan",
+   "datos_revisados": "2026-12-04"
   },
   {
    "slug": "photoroom",
@@ -12788,6 +15655,179 @@
    "datos_revisados": "2026-10-08"
   },
   {
+   "slug": "praxis",
+   "nombre": "Praxis",
+   "que_hace": "Soluciones tecnológicas y servicios financieros",
+   "categoria": "Finanzas",
+   "otras_categorias": [],
+   "pais": "México",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": null,
+   "precio_desde_usd": null,
+   "periodo_precio": null,
+   "plan_gratis": null,
+   "prueba_gratis": null,
+   "app_movil": null,
+   "para": [
+    "pymes",
+    "freelancers",
+    "consultorios-medicos"
+   ],
+   "tareas": [],
+   "funciones": [
+    "Soluciones personalizadas",
+    "Capacitación especializada",
+    "E-Factura",
+    "IA y Data Analytics",
+    "Gestión de procesos TI",
+    "Servicios de Cloud"
+   ],
+   "integraciones": [
+    "SAP",
+    "API Platform",
+    "Global Transactions"
+   ],
+   "soporte": [
+    "correo"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://praxisglobe.com",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/praxis",
+   "datos_revisados": "2026-12-02"
+  },
+  {
+   "slug": "prescrypto",
+   "nombre": "Prescrypto",
+   "que_hace": "Recetas médicas electrónicas gratis para médicos, enviadas por WhatsApp",
+   "categoria": "Salud",
+   "otras_categorias": [],
+   "pais": "México",
+   "ciudad": "CDMX",
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": null,
+   "precio_desde_usd": null,
+   "periodo_precio": null,
+   "plan_gratis": true,
+   "prueba_gratis": null,
+   "app_movil": null,
+   "para": [
+    "consultorios-medicos"
+   ],
+   "tareas": [
+    "expediente-clinico"
+   ],
+   "funciones": [
+    "Recetas electrónicas con QR",
+    "Envío por WhatsApp o correo",
+    "Interacciones entre medicamentos",
+    "Historial de recetas",
+    "Digitalización de recetas en papel",
+    "Surtido en farmacias aliadas"
+   ],
+   "integraciones": [
+    "WhatsApp",
+    "Farmalisto",
+    "Prixz",
+    "Walmart",
+    "FarmaGo",
+    "Farmapronto"
+   ],
+   "soporte": [],
+   "puntos_mes": 0,
+   "sitio_web": "https://prescrypto.com",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/prescrypto",
+   "datos_revisados": "2026-12-04"
+  },
+  {
+   "slug": "prisma-master",
+   "nombre": "Prisma Master",
+   "que_hace": "Presupuestos y precios unitarios en la nube para obra en México",
+   "categoria": "Construcción",
+   "otras_categorias": [],
+   "pais": "México",
+   "ciudad": "CDMX",
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": 989,
+   "precio_desde_usd": null,
+   "periodo_precio": "mes",
+   "plan_gratis": false,
+   "prueba_gratis": null,
+   "app_movil": null,
+   "para": [
+    "constructoras",
+    "arquitectos"
+   ],
+   "tareas": [
+    "gestionar-proyectos",
+    "reportes-y-datos"
+   ],
+   "funciones": [
+    "Presupuestos por precios unitarios",
+    "Estimados paramétricos por m²",
+    "Base de 9,500 conceptos",
+    "Actualización mensual de insumos",
+    "Programa de obra",
+    "Reportes para obra pública"
+   ],
+   "integraciones": [
+    "Procore"
+   ],
+   "soporte": [],
+   "puntos_mes": 0,
+   "sitio_web": "https://prismamaster.mx",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/prisma-master",
+   "datos_revisados": "2026-12-04"
+  },
+  {
+   "slug": "procore",
+   "nombre": "Procore",
+   "que_hace": "Gestión de obra en la nube: planos, bitácora, calidad y costos",
+   "categoria": "Construcción",
+   "otras_categorias": [
+    "Productividad"
+   ],
+   "pais": "EE.UU.",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": null,
+   "precio_desde_usd": null,
+   "periodo_precio": null,
+   "plan_gratis": null,
+   "prueba_gratis": null,
+   "app_movil": true,
+   "para": [
+    "constructoras",
+    "empresas-grandes"
+   ],
+   "tareas": [
+    "gestionar-proyectos",
+    "comunicacion-equipo",
+    "reportes-y-datos",
+    "automatizar-con-ia"
+   ],
+   "funciones": [
+    "Bitácora diaria de obra",
+    "Inspecciones e incidentes",
+    "Presupuestos y licitaciones",
+    "Gestión de planos y documentos",
+    "Agentes de IA para obra",
+    "App móvil para campo"
+   ],
+   "integraciones": [
+    "Prisma Master"
+   ],
+   "soporte": [],
+   "puntos_mes": 0,
+   "sitio_web": "https://procore.com",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/procore",
+   "datos_revisados": "2026-12-04"
+  },
+  {
    "slug": "proscai",
    "nombre": "Proscai",
    "que_hace": "ERP mexicano con producción, punto de venta y EDI para cadenas",
@@ -13061,6 +16101,49 @@
    "datos_revisados": "2026-10-26"
   },
   {
+   "slug": "pulsar",
+   "nombre": "Pulsar",
+   "que_hace": "Plataforma industrial para manufactura",
+   "categoria": "Manufactura",
+   "otras_categorias": [],
+   "pais": "México",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": null,
+   "precio_desde_usd": null,
+   "periodo_precio": null,
+   "plan_gratis": null,
+   "prueba_gratis": null,
+   "app_movil": null,
+   "para": [
+    "constructoras",
+    "fabricas",
+    "pymes"
+   ],
+   "tareas": [
+    "reportes-y-datos"
+   ],
+   "funciones": [
+    "Monitoreo en tiempo real",
+    "Sin depender del PLC",
+    "Instalación en días",
+    "Alertas automáticas",
+    "Análisis de datos con IA",
+    "Reportes personalizados"
+   ],
+   "integraciones": [
+    "API pública"
+   ],
+   "soporte": [
+    "correo"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://pulsarml.com",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/pulsar",
+   "datos_revisados": "2026-12-07"
+  },
+  {
    "slug": "purobarber",
    "nombre": "PuroBarber",
    "que_hace": "Sistema para administrar barberías y barberos",
@@ -13100,7 +16183,7 @@
    "soporte": [
     "correo"
    ],
-   "puntos_mes": 1,
+   "puntos_mes": 0,
    "sitio_web": "https://purobarber.com",
    "ficha_mexsaas": "https://www.mexsaas.com/p/purobarber",
    "datos_revisados": "2026-10-18"
@@ -13758,6 +16841,59 @@
    "datos_revisados": "2026-11-19"
   },
   {
+   "slug": "ruedata",
+   "nombre": "RueData",
+   "que_hace": "Gestión de llantas para flotas con inspección digital y predicción con IA",
+   "categoria": "Movilidad",
+   "otras_categorias": [
+    "Logística y envíos",
+    "Inteligencia artificial"
+   ],
+   "pais": "EE.UU.",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": null,
+   "precio_desde_usd": null,
+   "periodo_precio": null,
+   "plan_gratis": null,
+   "prueba_gratis": null,
+   "app_movil": true,
+   "para": [
+    "transportistas",
+    "empresas-grandes"
+   ],
+   "tareas": [
+    "reportes-y-datos",
+    "automatizar-con-ia",
+    "automatizar-con-api"
+   ],
+   "funciones": [
+    "Predicción de desgaste con IA",
+    "Inspección digital sin conexión",
+    "Alertas automáticas de mantenimiento",
+    "Medición de profundidad y presión",
+    "Análisis de compras de llantas",
+    "Gestión de varias flotas"
+   ],
+   "integraciones": [
+    "Samsara",
+    "Geotab",
+    "Netfleet",
+    "Traffilog",
+    "Fleet Complete",
+    "Translogik"
+   ],
+   "soporte": [
+    "telefono",
+    "correo"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://ruedata.ai",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/ruedata",
+   "datos_revisados": "2026-12-04"
+  },
+  {
    "slug": "runa",
    "nombre": "Runa",
    "que_hace": "Nómina y personas para empresas",
@@ -13796,7 +16932,7 @@
     "SAT"
    ],
    "soporte": [],
-   "puntos_mes": 69,
+   "puntos_mes": 68,
    "sitio_web": "https://runahr.com",
    "ficha_mexsaas": "https://www.mexsaas.com/p/runa",
    "datos_revisados": "2026-10-01"
@@ -14433,6 +17569,51 @@
    "datos_revisados": "2026-11-19"
   },
   {
+   "slug": "sieescolar",
+   "nombre": "SieEscolar",
+   "que_hace": "Gestión académica y cobranza escolar en línea",
+   "categoria": "Educación",
+   "otras_categorias": [],
+   "pais": "México",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": 2900,
+   "precio_desde_usd": null,
+   "periodo_precio": "mes",
+   "plan_gratis": null,
+   "prueba_gratis": true,
+   "app_movil": true,
+   "para": [
+    "escuelas"
+   ],
+   "tareas": [
+    "facturar",
+    "cobrar",
+    "atencion-clientes"
+   ],
+   "funciones": [
+    "cobranza en línea",
+    "facturación CFDI 4.0",
+    "comunicación escolar",
+    "administración académica",
+    "reportes académicos y financieros",
+    "tienda en línea"
+   ],
+   "integraciones": [
+    "WhatsApp",
+    "correo electrónico"
+   ],
+   "soporte": [
+    "whatsapp",
+    "correo"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://sieescolar.mx",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/sieescolar",
+   "datos_revisados": "2026-11-25"
+  },
+  {
    "slug": "siigo-aspel",
    "nombre": "Siigo Aspel",
    "que_hace": "Sistemas contables y administrativos",
@@ -14518,10 +17699,103 @@
    ],
    "integraciones": [],
    "soporte": [],
-   "puntos_mes": 0,
+   "puntos_mes": 1,
    "sitio_web": "https://simetrik.com",
    "ficha_mexsaas": "https://www.mexsaas.com/p/simetrik",
    "datos_revisados": "2026-10-08"
+  },
+  {
+   "slug": "simmple",
+   "nombre": "Simmple",
+   "que_hace": "Facturación, contabilidad y nómina con contadores para personas y empresas",
+   "categoria": "Contabilidad",
+   "otras_categorias": [
+    "RH y nómina"
+   ],
+   "pais": "México",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": 549,
+   "precio_desde_usd": null,
+   "periodo_precio": "mes",
+   "plan_gratis": null,
+   "prueba_gratis": true,
+   "app_movil": null,
+   "para": [
+    "pymes",
+    "freelancers"
+   ],
+   "tareas": [
+    "facturar",
+    "contabilidad",
+    "nomina"
+   ],
+   "funciones": [
+    "Facturación multi-RFC",
+    "Sincronización de facturas con el SAT",
+    "Declaraciones y cierres contables",
+    "Nómina con IDSE y SUA",
+    "Gestión de devolución anual",
+    "Trámites REPSE"
+   ],
+   "integraciones": [
+    "SAT"
+   ],
+   "soporte": [
+    "whatsapp",
+    "telefono",
+    "correo"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://simmple.mx",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/simmple",
+   "datos_revisados": "2026-12-04"
+  },
+  {
+   "slug": "simon",
+   "nombre": "Simón",
+   "que_hace": "Microcursos con IA en el celular para capacitar a personal operativo",
+   "categoria": "Educación",
+   "otras_categorias": [
+    "RH y nómina",
+    "Inteligencia artificial"
+   ],
+   "pais": "México",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": null,
+   "precio_desde_usd": 300,
+   "periodo_precio": "mes",
+   "plan_gratis": false,
+   "prueba_gratis": true,
+   "app_movil": false,
+   "para": [
+    "empresas-grandes"
+   ],
+   "tareas": [
+    "automatizar-con-ia",
+    "comunicacion-equipo",
+    "reportes-y-datos"
+   ],
+   "funciones": [
+    "Cursos creados con IA",
+    "Acceso sin instalar app",
+    "Evidencias con foto o voz",
+    "Comunicados con seguimiento",
+    "Reportes por sucursal",
+    "Exportación a Excel"
+   ],
+   "integraciones": [
+    "SAP SuccessFactors",
+    "SCORM"
+   ],
+   "soporte": [],
+   "puntos_mes": 0,
+   "sitio_web": "https://holasimon.ai",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/simon",
+   "datos_revisados": "2026-12-04"
   },
   {
    "slug": "simplark",
@@ -14622,6 +17896,50 @@
    "datos_revisados": "2026-10-08"
   },
   {
+   "slug": "sincola",
+   "nombre": "SinCola",
+   "que_hace": "Gestión de filas, turnos digitales y citas para bancos, salud y gobierno",
+   "categoria": "Atención a clientes",
+   "otras_categorias": [
+    "Agenda y reservas"
+   ],
+   "pais": "México",
+   "ciudad": null,
+   "fundada": 2012,
+   "verificado": false,
+   "precio_desde_mxn": null,
+   "precio_desde_usd": null,
+   "periodo_precio": null,
+   "plan_gratis": null,
+   "prueba_gratis": null,
+   "app_movil": null,
+   "para": [
+    "empresas-grandes"
+   ],
+   "tareas": [
+    "agendar-citas",
+    "atencion-clientes",
+    "reportes-y-datos"
+   ],
+   "funciones": [
+    "Turno desde el celular",
+    "Turnos con QR y kiosco",
+    "Agendamiento de citas",
+    "Videoatención",
+    "Encuestas de satisfacción",
+    "Indicadores en tiempo real"
+   ],
+   "integraciones": [],
+   "soporte": [
+    "telefono",
+    "correo"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://sin-cola.com",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/sincola",
+   "datos_revisados": "2026-12-04"
+  },
+  {
    "slug": "sirvo",
    "nombre": "Sirvo",
    "que_hace": "Automatiza tu restaurante y mejora tu servicio",
@@ -14658,7 +17976,7 @@
     "whatsapp",
     "correo"
    ],
-   "puntos_mes": 356,
+   "puntos_mes": 175,
    "sitio_web": "https://sirvoapp.com",
    "ficha_mexsaas": "https://www.mexsaas.com/p/sirvo",
    "datos_revisados": "2026-11-09"
@@ -15114,6 +18432,54 @@
    "datos_revisados": "2026-11-21"
   },
   {
+   "slug": "sora",
+   "nombre": "Sora",
+   "que_hace": "Cumplimiento laboral: contratos, expedientes, reloj checador y recibos",
+   "categoria": "RH y nómina",
+   "otras_categorias": [
+    "Legal"
+   ],
+   "pais": "México",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": null,
+   "precio_desde_usd": null,
+   "periodo_precio": null,
+   "plan_gratis": null,
+   "prueba_gratis": null,
+   "app_movil": null,
+   "para": [
+    "pymes",
+    "empresas-grandes"
+   ],
+   "tareas": [
+    "firmar-contratos",
+    "automatizar-con-ia"
+   ],
+   "funciones": [
+    "Contratos con firma electrónica",
+    "Expedientes laborales digitales",
+    "Firma de recibos de nómina",
+    "Reloj checador",
+    "Vacaciones según la LFT",
+    "Cumplimiento laboral con IA"
+   ],
+   "integraciones": [
+    "IMSS",
+    "SAT"
+   ],
+   "soporte": [
+    "correo",
+    "whatsapp",
+    "chat"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://sora.mx",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/sora",
+   "datos_revisados": "2026-12-04"
+  },
+  {
    "slug": "soy-norma",
    "nombre": "Soy Norma",
    "que_hace": "NOM-035 y apoyo psicológico para tu equipo",
@@ -15151,6 +18517,49 @@
    "sitio_web": "https://soynorma.com",
    "ficha_mexsaas": "https://www.mexsaas.com/p/soy-norma",
    "datos_revisados": "2026-10-01"
+  },
+  {
+   "slug": "spider-fleet",
+   "nombre": "SPIDER",
+   "que_hace": "Rastreo, mantenimiento, gastos y documentos de tu flotilla en una app",
+   "categoria": "Movilidad",
+   "otras_categorias": [
+    "Logística y envíos"
+   ],
+   "pais": "México",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": null,
+   "precio_desde_usd": null,
+   "periodo_precio": null,
+   "plan_gratis": null,
+   "prueba_gratis": null,
+   "app_movil": true,
+   "para": [
+    "transportistas",
+    "constructoras"
+   ],
+   "tareas": [
+    "reportes-y-datos",
+    "gastos-empresa"
+   ],
+   "funciones": [
+    "Mapa en vivo cada 10 segundos",
+    "Geocercas y alertas de desvío",
+    "Mantenimiento por km u horas",
+    "Registro de combustible y gastos",
+    "Documentos con aviso de vencimiento",
+    "Reportes en PDF y Excel"
+   ],
+   "integraciones": [],
+   "soporte": [
+    "correo"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://spider.com.mx",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/spider-fleet",
+   "datos_revisados": "2026-12-04"
   },
   {
    "slug": "spin-by-oxxo",
@@ -15275,6 +18684,53 @@
    "sitio_web": "https://stripe.com",
    "ficha_mexsaas": "https://www.mexsaas.com/p/stripe",
    "datos_revisados": "2026-10-01"
+  },
+  {
+   "slug": "superleads",
+   "nombre": "SuperLeads",
+   "que_hace": "Gestión de inscripciones para instituciones educativas",
+   "categoria": "Educación",
+   "otras_categorias": [],
+   "pais": "México",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": null,
+   "precio_desde_usd": null,
+   "periodo_precio": null,
+   "plan_gratis": false,
+   "prueba_gratis": false,
+   "app_movil": null,
+   "para": [
+    "escuelas"
+   ],
+   "tareas": [
+    "agendar-citas",
+    "atencion-clientes",
+    "facturar"
+   ],
+   "funciones": [
+    "Generación de demanda",
+    "Optimización continua",
+    "Medición en tiempo real",
+    "Embudo de inscripciones",
+    "Sistema integrado",
+    "Acompañamiento estratégico"
+   ],
+   "integraciones": [
+    "WhatsApp",
+    "Correo",
+    "Calendario",
+    "Google Ads",
+    "Meta Ads"
+   ],
+   "soporte": [
+    "correo"
+   ],
+   "puntos_mes": 75,
+   "sitio_web": "https://superleads.mx",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/superleads",
+   "datos_revisados": "2026-12-03"
   },
   {
    "slug": "svision",
@@ -15461,6 +18917,50 @@
    "datos_revisados": "2026-10-08"
   },
   {
+   "slug": "syscap",
+   "nombre": "Syscap",
+   "que_hace": "Gestión de fondeo privado y fondeadores para SOFOMES, con CFDI y app móvil",
+   "categoria": "Finanzas",
+   "otras_categorias": [],
+   "pais": "México",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": null,
+   "precio_desde_usd": null,
+   "periodo_precio": null,
+   "plan_gratis": null,
+   "prueba_gratis": null,
+   "app_movil": true,
+   "para": [],
+   "tareas": [
+    "facturar",
+    "automatizar-con-api",
+    "reportes-y-datos"
+   ],
+   "funciones": [
+    "Contratos y pagarés de fondeo",
+    "Estados de cuenta automáticos",
+    "Archivos de dispersión de pagos",
+    "Timbrado de CFDI y TXT SAT",
+    "App para fondeadores",
+    "Avisos por correo y WhatsApp"
+   ],
+   "integraciones": [
+    "MiFiel",
+    "Quién es Quién",
+    "SAT"
+   ],
+   "soporte": [
+    "correo",
+    "whatsapp"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://syscap.com.mx",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/syscap",
+   "datos_revisados": "2026-12-04"
+  },
+  {
    "slug": "tally",
    "nombre": "tally",
    "que_hace": "constituye empresa en mexico",
@@ -15565,6 +19065,104 @@
    "datos_revisados": "2026-11-09"
   },
   {
+   "slug": "taxdown",
+   "nombre": "TaxDown",
+   "que_hace": "Declaración anual y recuperación de saldos a favor",
+   "categoria": "Finanzas",
+   "otras_categorias": [],
+   "pais": "México",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": 549,
+   "precio_desde_usd": null,
+   "periodo_precio": "año",
+   "plan_gratis": null,
+   "prueba_gratis": true,
+   "app_movil": true,
+   "para": [
+    "pymes",
+    "freelancers",
+    "consultorios-medicos"
+   ],
+   "tareas": [
+    "reclutar",
+    "cobrar",
+    "facturar"
+   ],
+   "funciones": [
+    "Chequeo fiscal",
+    "Asesoría personalizada",
+    "Simulador de declaración",
+    "Chequeo fiscal anual",
+    "Acompañamiento profesional",
+    "Recuperación de saldo a favor"
+   ],
+   "integraciones": [
+    "SAT",
+    "e.firma",
+    "WhatsApp"
+   ],
+   "soporte": [
+    "whatsapp",
+    "correo",
+    "telefono"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://taxdown.com.mx",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/taxdown",
+   "datos_revisados": "2026-12-03"
+  },
+  {
+   "slug": "taxo",
+   "nombre": "Taxo",
+   "que_hace": "Descarga masiva del SAT, cálculo de impuestos y timbrado con IA para contadores",
+   "categoria": "Contabilidad",
+   "otras_categorias": [
+    "Inteligencia artificial",
+    "Desarrollo y APIs"
+   ],
+   "pais": "México",
+   "ciudad": "CDMX",
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": 990,
+   "precio_desde_usd": null,
+   "periodo_precio": "mes",
+   "plan_gratis": null,
+   "prueba_gratis": null,
+   "app_movil": null,
+   "para": [
+    "contadores"
+   ],
+   "tareas": [
+    "contabilidad",
+    "facturar",
+    "automatizar-con-ia",
+    "automatizar-con-api"
+   ],
+   "funciones": [
+    "Descarga masiva de CFDI del SAT",
+    "Cálculo de IVA, ISR y DIOT",
+    "Clasificación con IA",
+    "Timbrado masivo de CFDI",
+    "Facturación por WhatsApp y Excel",
+    "Clientes y RFC ilimitados"
+   ],
+   "integraciones": [
+    "SAT",
+    "WhatsApp",
+    "Excel"
+   ],
+   "soporte": [
+    "whatsapp"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://taxo.co",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/taxo",
+   "datos_revisados": "2026-12-04"
+  },
+  {
    "slug": "teamwork",
    "nombre": "Teamwork.com",
    "que_hace": "Gestión de proyectos y horas facturables para agencias",
@@ -15608,6 +19206,56 @@
    "sitio_web": "https://teamwork.com",
    "ficha_mexsaas": "https://www.mexsaas.com/p/teamwork",
    "datos_revisados": "2026-11-07"
+  },
+  {
+   "slug": "ticketopolis",
+   "nombre": "Ticketopolis",
+   "que_hace": "Venta de boletos en línea y taquilla para conciertos, congresos y eventos",
+   "categoria": "Agenda y reservas",
+   "otras_categorias": [
+    "E-commerce"
+   ],
+   "pais": "EE.UU.",
+   "ciudad": "Monterrey",
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": null,
+   "precio_desde_usd": null,
+   "periodo_precio": "por uso",
+   "plan_gratis": true,
+   "prueba_gratis": null,
+   "app_movil": null,
+   "para": [
+    "pymes"
+   ],
+   "tareas": [
+    "cobrar",
+    "pagos-en-linea",
+    "punto-de-venta",
+    "reportes-y-datos"
+   ],
+   "funciones": [
+    "Boletos numerados o por zona",
+    "Taquilla en sitio",
+    "Boletos por WhatsApp",
+    "Acceso con escaneo",
+    "Reportes en Excel",
+    "Pagos a meses"
+   ],
+   "integraciones": [
+    "WhatsApp",
+    "Meta",
+    "TikTok",
+    "Coppel Pay"
+   ],
+   "soporte": [
+    "whatsapp",
+    "correo"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://ticketopolis.com",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/ticketopolis",
+   "datos_revisados": "2026-12-04"
   },
   {
    "slug": "tiendanube",
@@ -16016,10 +19664,62 @@
    "soporte": [
     "correo"
    ],
-   "puntos_mes": 55,
+   "puntos_mes": 56,
    "sitio_web": "https://trato.io",
    "ficha_mexsaas": "https://www.mexsaas.com/p/trato",
    "datos_revisados": "2026-10-01"
+  },
+  {
+   "slug": "traveldesk",
+   "nombre": "TravelDesk",
+   "que_hace": "Reservas y operación para tours, traslados y renta de autos",
+   "categoria": "Hotelería y turismo",
+   "otras_categorias": [
+    "Agenda y reservas"
+   ],
+   "pais": "México",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": 2039,
+   "precio_desde_usd": null,
+   "periodo_precio": "mes",
+   "plan_gratis": false,
+   "prueba_gratis": true,
+   "app_movil": null,
+   "para": [
+    "restaurantes",
+    "pymes"
+   ],
+   "tareas": [
+    "agendar-citas",
+    "pagos-en-linea",
+    "crm-ventas",
+    "atender-whatsapp",
+    "administrar-hotel"
+   ],
+   "funciones": [
+    "Motor de reservas con tu marca",
+    "Horarios y cupo por salida",
+    "Precios por edad y tarifas de grupo",
+    "Links de pago y cobro en línea",
+    "Confirmación con QR o pase digital",
+    "WhatsApp dentro del CRM"
+   ],
+   "integraciones": [
+    "Stripe",
+    "WhatsApp Business",
+    "WordPress",
+    "Google Calendar"
+   ],
+   "soporte": [
+    "whatsapp",
+    "correo"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://traveldesk.mx",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/traveldesk",
+   "datos_revisados": "2026-12-04"
   },
   {
    "slug": "treble",
@@ -16331,7 +20031,7 @@
     "correo",
     "telefono"
    ],
-   "puntos_mes": 325,
+   "puntos_mes": 175,
    "sitio_web": "https://tufacturapro.com",
    "ficha_mexsaas": "https://www.mexsaas.com/p/tufacturapro",
    "datos_revisados": "2026-11-04"
@@ -16544,6 +20244,54 @@
    "sitio_web": "https://ubits.com",
    "ficha_mexsaas": "https://www.mexsaas.com/p/ubits",
    "datos_revisados": "2026-10-08"
+  },
+  {
+   "slug": "ungga",
+   "nombre": "Ungga",
+   "que_hace": "Agente de IA que atiende y agenda prospectos de inmobiliarias por WhatsApp",
+   "categoria": "Inmobiliario",
+   "otras_categorias": [
+    "Inteligencia artificial",
+    "WhatsApp y chat"
+   ],
+   "pais": "México",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": null,
+   "precio_desde_usd": 50,
+   "periodo_precio": "por uso",
+   "plan_gratis": false,
+   "prueba_gratis": null,
+   "app_movil": null,
+   "para": [
+    "inmobiliarias"
+   ],
+   "tareas": [
+    "atender-whatsapp",
+    "automatizar-con-ia",
+    "crm-ventas"
+   ],
+   "funciones": [
+    "Respuesta inmediata a leads",
+    "Perfilado de prospectos",
+    "Búsqueda en tu inventario",
+    "Agenda de visitas y recordatorios",
+    "Reparto de leads entre asesores",
+    "Página web para la inmobiliaria"
+   ],
+   "integraciones": [
+    "WhatsApp",
+    "Mica Rent"
+   ],
+   "soporte": [
+    "correo",
+    "telefono"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://ungga.com",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/ungga",
+   "datos_revisados": "2026-12-04"
   },
   {
    "slug": "upnify",
@@ -16780,7 +20528,7 @@
     "Odoo"
    ],
    "soporte": [],
-   "puntos_mes": 76,
+   "puntos_mes": 75,
    "sitio_web": "https://ventiapp.mx",
    "ficha_mexsaas": "https://www.mexsaas.com/p/ventiapp",
    "datos_revisados": "2026-10-01"
@@ -16833,7 +20581,7 @@
     "telefono",
     "correo"
    ],
-   "puntos_mes": 0,
+   "puntos_mes": 1,
    "sitio_web": "https://verificamex.com",
    "ficha_mexsaas": "https://www.mexsaas.com/p/verificamex",
    "datos_revisados": "2026-11-19"
@@ -17016,8 +20764,10 @@
    "slug": "visor-de-presupuestos",
    "nombre": "Visor de Presupuestos",
    "que_hace": "Revisa presupuestos de obra desde el navegador",
-   "categoria": "Productividad",
-   "otras_categorias": [],
+   "categoria": "Construcción",
+   "otras_categorias": [
+    "Productividad"
+   ],
    "pais": "México",
    "ciudad": null,
    "fundada": null,
@@ -17332,6 +21082,51 @@
    "datos_revisados": "2026-10-08"
   },
   {
+   "slug": "we-book-you",
+   "nombre": "We Book You",
+   "que_hace": "Plataforma para reservar y controlar los viajes de negocio de tu empresa",
+   "categoria": "Hotelería y turismo",
+   "otras_categorias": [
+    "Finanzas"
+   ],
+   "pais": "México",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": null,
+   "precio_desde_usd": null,
+   "periodo_precio": "mes",
+   "plan_gratis": null,
+   "prueba_gratis": null,
+   "app_movil": null,
+   "para": [
+    "pymes",
+    "empresas-grandes"
+   ],
+   "tareas": [
+    "gastos-empresa",
+    "reportes-y-datos",
+    "credito-empresa"
+   ],
+   "funciones": [
+    "Reserva de vuelos y hoteles",
+    "Autobuses, autos y traslados",
+    "Control de facturas",
+    "WBY Wallet para gastos",
+    "Roles y aprobaciones",
+    "Reportes en tiempo real"
+   ],
+   "integraciones": [],
+   "soporte": [
+    "telefono",
+    "correo"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://webookyou.com",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/we-book-you",
+   "datos_revisados": "2026-12-04"
+  },
+  {
    "slug": "webex",
    "nombre": "Webex",
    "que_hace": "Videollamadas, mensajería y pizarras compartidas para equipos",
@@ -17462,6 +21257,49 @@
    "sitio_web": "https://wekall.co",
    "ficha_mexsaas": "https://www.mexsaas.com/p/wekall",
    "datos_revisados": "2026-10-01"
+  },
+  {
+   "slug": "welbe",
+   "nombre": "Welbe",
+   "que_hace": "Salud ocupacional y beneficios médicos para empresas en una plataforma",
+   "categoria": "Salud",
+   "otras_categorias": [
+    "RH y nómina"
+   ],
+   "pais": "México",
+   "ciudad": "CDMX",
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": null,
+   "precio_desde_usd": null,
+   "periodo_precio": null,
+   "plan_gratis": null,
+   "prueba_gratis": null,
+   "app_movil": true,
+   "para": [
+    "empresas-grandes"
+   ],
+   "tareas": [
+    "beneficios-empleados",
+    "expediente-clinico",
+    "reportes-y-datos"
+   ],
+   "funciones": [
+    "Expediente clínico ocupacional",
+    "Gestión de incapacidades",
+    "Telemedicina y línea de crisis",
+    "Chequeos y estudios médicos",
+    "Reportes de salud ocupacional",
+    "App y web para empleados"
+   ],
+   "integraciones": [],
+   "soporte": [
+    "correo"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://welbecare.com",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/welbe",
+   "datos_revisados": "2026-12-04"
   },
   {
    "slug": "weship",
@@ -17737,7 +21575,7 @@
    "soporte": [
     "whatsapp"
    ],
-   "puntos_mes": 83,
+   "puntos_mes": 82,
    "sitio_web": "https://worky.mx",
    "ficha_mexsaas": "https://www.mexsaas.com/p/worky",
    "datos_revisados": "2026-10-01"
@@ -17930,7 +21768,7 @@
     "correo",
     "telefono"
    ],
-   "puntos_mes": 0,
+   "puntos_mes": 1,
    "sitio_web": "https://xpazul.com",
    "ficha_mexsaas": "https://www.mexsaas.com/p/xp-azul",
    "datos_revisados": "2026-10-08"
@@ -18326,6 +22164,48 @@
    "datos_revisados": "2026-10-08"
   },
   {
+   "slug": "zenpli",
+   "nombre": "Zenpli",
+   "que_hace": "APIs de KYC, KYB y prevención de fraude para fintechs y comercios",
+   "categoria": "Desarrollo y APIs",
+   "otras_categorias": [
+    "Ciberseguridad"
+   ],
+   "pais": "México",
+   "ciudad": "CDMX",
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": null,
+   "precio_desde_usd": null,
+   "periodo_precio": null,
+   "plan_gratis": null,
+   "prueba_gratis": null,
+   "app_movil": null,
+   "para": [
+    "startups",
+    "empresas-grandes",
+    "desarrolladores"
+   ],
+   "tareas": [
+    "automatizar-con-api",
+    "proteger-informacion"
+   ],
+   "funciones": [
+    "Score de identidad con datos alternativos",
+    "Alta de clientes KYC por API",
+    "KYB con extracción de documentos",
+    "Validación de cuentas bancarias",
+    "Revisión PLD de pagos",
+    "Decisión estandarizada por reglas"
+   ],
+   "integraciones": [],
+   "soporte": [],
+   "puntos_mes": 0,
+   "sitio_web": "https://zenpli.com",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/zenpli",
+   "datos_revisados": "2026-12-04"
+  },
+  {
    "slug": "zoho-crm",
    "nombre": "Zoho CRM",
    "que_hace": "CRM para dar seguimiento a prospectos y ventas, gratis hasta 3 usuarios",
@@ -18497,6 +22377,59 @@
    "sitio_web": "https://zubale.com",
    "ficha_mexsaas": "https://www.mexsaas.com/p/zubale",
    "datos_revisados": "2026-10-01"
+  },
+  {
+   "slug": "zumma",
+   "nombre": "Zumma",
+   "que_hace": "Tickets por WhatsApp convertidos en facturas y gastos conciliados",
+   "categoria": "Finanzas",
+   "otras_categorias": [
+    "Contabilidad",
+    "WhatsApp y chat"
+   ],
+   "pais": "México",
+   "ciudad": null,
+   "fundada": null,
+   "verificado": false,
+   "precio_desde_mxn": 300,
+   "precio_desde_usd": null,
+   "periodo_precio": "mes",
+   "plan_gratis": null,
+   "prueba_gratis": true,
+   "app_movil": null,
+   "para": [
+    "pymes",
+    "empresas-grandes",
+    "transportistas"
+   ],
+   "tareas": [
+    "gastos-empresa",
+    "automatizar-con-ia"
+   ],
+   "funciones": [
+    "Tickets por WhatsApp",
+    "Solicitud de facturas al comercio",
+    "Conciliación bancaria con IA",
+    "Aprobaciones de gastos",
+    "Presupuestos por centro de costos",
+    "Facturas en PDF y XML"
+   ],
+   "integraciones": [
+    "WhatsApp",
+    "SAP",
+    "Oracle",
+    "Odoo",
+    "Workday",
+    "Microsoft Dynamics 365"
+   ],
+   "soporte": [
+    "whatsapp",
+    "correo"
+   ],
+   "puntos_mes": 0,
+   "sitio_web": "https://zummafinancial.com",
+   "ficha_mexsaas": "https://www.mexsaas.com/p/zumma",
+   "datos_revisados": "2026-12-04"
   },
   {
    "slug": "zuvet",

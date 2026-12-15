@@ -39,7 +39,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "rows": 496,
+      "rows": 507,
       "schema": {
         "fields": [
           {
